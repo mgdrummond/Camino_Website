@@ -1,0 +1,82 @@
+---
+title: "Day 6: Markina-Xemein to Mendata"
+date: 2026-07-08
+description: "___"
+categories:
+  - Camino del Norte
+---
+
+## The journey begins
+
+\[What were you feeling that morning? What was it like finally setting off?\]
+
+## The route
+
+**Markina-Xemein → Mendata**
+
+- **Date:** July 8, 2026
+- **Route:** Camino del Norte
+- **Distance:** 22 km (14 miles)
+
+\[Describe the day's walk, scenery, terrain, and weather.\]
+
+## Along the way
+
+\[Favorite views, towns, food, people you met, challenges, or funny moments.\] \## The journey begins
+
+\[Your opening paragraph goes here.\]
+
+\![A photo from the first morning of the Camino.
+
+::: {layout-ncol="3"}
+![lots of farmland today](../images/day-06/IMG_0695.jpeg)
+
+![lots of selfies](../images/day-06/IMG_0677.jpeg)
+
+![horzez](../images/day-06/IMG_0688.jpeg)
+:::
+
+::: {layout-ncol="2"}
+
+![lots of traffic mirror selfies](../images/day-06/IMG_0679.jpeg)
+
+![angie and scott in hydrangea paradise](../images/day-06/IMG_0726.jpeg)
+
+:::
+
+::: {layout-ncol="3"}
+
+![sometimes the arrows lead you down strange ways](../images/day-06/IMG_0683.jpeg)
+
+![or to amazing monasteries](../images/day-06/IMG_0713.jpeg)
+
+![with no lights on](../images/day-06/IMG_0715.jpeg)
+
+:::
+
+::: {layout-ncol="2"}
+
+![donkeys!](../images/day-06/IMG_0704.jpeg)
+
+![very friendly](../images/day-06/IMG_0707.jpeg)
+
+:::
+
+
+![ella's drawings from our night on the patio](../images/day-06/IMG_0733.jpeg)
+
+::: {layout-ncol="2"}
+
+![group dinner with about 5 different languages going. i sat next to __ who worked at a spanish TV news channel](../images/day-06/IMG_0734.jpeg)
+
+![my bunk room](../images/day-06/IMG_0739.jpeg)
+
+:::
+
+::: {layout-ncol="2"}
+
+![view from the patio](../images/day-06/IMG_0742.jpeg)
+
+![lots of guitar and games and talk of tree planting out here (wouldn't ya know that __ and __ can plant 2-4 thousand trees a day)](../images/day-06/IMG_0740.jpeg)
+
+:::

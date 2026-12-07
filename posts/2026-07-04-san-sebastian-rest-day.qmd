@@ -1,0 +1,53 @@
+---
+title: "Day 2: San Sebastián"
+date: 2026-07-04
+description: "My only rest day of the trip!"
+categories:
+  - Camino del Norte
+---
+
+As I said, I woke up like the dead. Sore all over, exhausted, a bit demoralized. I got out of bed at the last minute to request another night stay because I knew I wouldn't make the next stage. Instead, I hiked all over San Sebastián -- some rest day!
+
+my first laundry, pinxtos, the beach, climbing all over Mount Urgall
+
+someone (nice old italian biker) did tell me happy fourth of july, although a day late.
+
+## The route
+
+**___ → ___**
+
+- **Date:** July 4, 2026
+- **Route:** Camino del Norte
+- **Distance:** __ km (__ miles)
+
+\[Describe the day's walk, scenery, terrain, and weather.\]
+
+## Along the way
+
+\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
+## The journey begins
+
+\[Your opening paragraph goes here.\]
+
+![A photo from the first morning of the Camino. 
+
+::: {layout-ncol="4"}
+
+![At the fort atop Mount Urgall](../images/day-02/IMG_0293.jpg)
+
+![I keep running into aperal spritzes... this one at a little bar on Mount Urgall](../images/day-02/IMG_0416.jpeg)
+
+![some pinxtos! the basque version of tapas, which San Sebastian is famous for](../images/day-02/IMG_0152.jpeg)
+
+![gorgeous view of the coast and the first hill I'd climb tomorrow!](../images/day-02/IMG_0428.jpeg)
+:::
+
+::: {layout-ncol="3"}
+
+![cathedrals galore](../images/day-02/IMG_0075.jpeg)
+
+![Mount Urgall is full of hidden paths and tunnels-- I wanted to explore forever](../images/day-02/IMG_0161.jpeg)
+
+![a fellow traveler taking in the sights](../images/day-02/IMG_0149.jpeg)
+
+:::

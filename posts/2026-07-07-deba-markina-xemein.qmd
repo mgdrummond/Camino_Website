@@ -1,0 +1,82 @@
+---
+title: "Day 5: Deba to Markina-Xemein"
+date: 2026-07-7
+description: "___"
+categories:
+  - Camino del Norte
+---
+
+## The journey begins
+
+\[What were you feeling that morning? What was it like finally setting off?\]
+
+
+## The route
+
+**Deba → Markina-Xemein**
+
+- **Date:** July 7, 2026
+- **Route:** Camino del Norte
+- **Distance:** 27 km (17 miles)
+
+\[Describe the day's walk, scenery, terrain, and weather.\]
+
+## Along the way
+
+\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
+## The journey begins
+
+\[Your opening paragraph goes here.\]
+
+::: {layout-ncol=2}
+
+![started the day with my typical breakfast -- cafe con leche and a croissant. Most days I burned my tongue trying to down the coffee as I saw pilgrims start to get ahead of me (its not a race, its not a race i tell myself)](../images/day-05/IMG_0598.jpeg)
+
+
+![more gorgeous scenery](../images/day-05/IMG_0603.jpeg)
+
+:::
+
+
+
+
+::: {layout-ncol="3"}
+
+![some of the route](../images/day-05/IMG_0631.jpeg)
+
+![it was SUPER hot with BIG hills](../images/day-05/IMG_0626.jpeg)
+
+![even the horses were hot](../images/day-05/IMG_0646.jpeg)
+
+:::
+
+
+::: {layout-ncol="2"}
+
+![some beautiful forest sections](../images/day-05/IMG_0604.jpeg)
+
+
+![a cathedral with giant mysterious rocks...](../images/day-05/IMG_0647.jpeg)
+
+
+:::
+
+::: {layout-ncol="3"}
+
+![got to my cute albergue outside Markina, finally feeling like I'm meeting people. This was the first traditional albergue I stayed at, with big family meals included. Now that I know this is an option, I'll seek them out wherever I can!](../images/day-05/IMG_0652.jpeg)
+
+![they had a loverly courtyard for pilgrims to sprawl out in and rest up ](../images/day-05/IMG_0661.jpeg)
+
+![hello from the bunk room](../images/day-05/IMG_0666.jpeg)
+
+:::
+
+
+::: {layout-ncol="2"}
+
+
+![till now I'd been eating the snacks I'd brought with me, but this was my first trip to the grocery store. SO EXCITING](../images/day-05/IMG_0655.jpeg)
+
+![the haul -- doesn't look like much but remember you have to carry everything! me and Eva spent a long time in the cookie aisle finding the lightest weight treats](../images/day-05/IMG_0657.jpeg)
+
+:::

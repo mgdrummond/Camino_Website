@@ -1,0 +1,81 @@
+---
+title: "Day 0: Arrival"
+date: 2026-07-02
+description: "Getting to the beginning."
+categories:
+  - Camino del Norte
+---
+
+## The journey begins
+
+\[What were you feeling that morning? What was it like finally setting off?\]
+
+On July 1st I flew from Denver to Frankfurt, and from there to Bilbao, a mid sized city in North East Spain. I felt like such a tourist (makes sense) getting off the bus with my giant backpack and no idea where to go. I walked all over town, by the famous guggenheim museum and accidentally walked right into an aperol spritz at a little outdoor cafe with live music. The sun set after 10 pm which was highly confusing.
+
+After a recovery night in Bilbao, on July 2nd, I took a bus (from a very confusing bus hub might I add) to Irun, a small town right on the border with France where the Camino del Norte begins.
+
+That day, I picked up my credential – a sort of passport for pilgrims – that you use to collect stamps from albergues, restaurants, or whoever happens to have a sello! I walked all over town (you'd think I should've saved my legs but what are ya gonna do?), and I had a delicious pato de magret for dinner and hardly slept a wink in anticipation.
+
+## The route
+
+**Denver → Irun**
+
+- **Date:** July 2, 2026
+- **Route:** Camino del Norte
+- **Distance:** 33.4 km (20.8 miles)
+
+\[Describe the day's walk, scenery, terrain, and weather.\]
+
+## Along the way
+
+\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
+
+## Arriving in San Sebastián
+
+\[Where did you stay? What did you do that evening? What were your first impressions?\]
+
+## Looking back
+
+\[What do you remember most about your first day?\]
+
+#image stuff
+
+::: {layout-ncol="2"}
+
+![I think I scared the kid next to me on the plane bc I was so jazzed that I just sat there for 10 hours](../images/day-01/IMG_9716.jpeg)
+
+![Bilbao Hotel](../images/day-01/IMG_9763.jpg)
+
+:::
+
+## The journey begins
+
+\[Your opening paragraph goes here.\]
+
+\![A photo from the first morning of the Camino.
+
+::: {layout-ncol="2"}
+
+![Bilbao Street](../images/day-01/IMG_9847.jpeg)
+
+![Cathedral](../images/day-01/IMG_9906.jpg)
+
+:::
+
+\ i really had no idea what i was getting into. I realized it would take me a whole week to trek back the distance covered in my hour and a half bus ride from Bilbao to Irun.
+
+![my first glimpse of some of the mountains i'd be hiking, from the bus from Bilbao to Irun](../images/day-01/IMG_9857.jpeg)
+
+::: {layout-ncol="2"}
+
+![The view from my hotel in Irun](../images/day-01/IMG_9863.jpeg)
+
+![Pato de magret](../images/day-01/IMG_9913.jpeg)
+
+:::
+
+## Along the way
+
+\[Your story continues here.\]
+
+#a weird little dog i saw, movin at the pace id hope to walk at {{< video ../images/day-01/IMG_9875.MOV>}}

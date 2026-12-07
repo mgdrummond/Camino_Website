@@ -1,0 +1,67 @@
+---
+title: "Day 24: San Ramao to Melide"
+date: 2026-07-26
+description: "___"
+categories:
+  - Camino Primitivo
+---
+
+## The journey begins
+
+\[What were you feeling that morning? What was it like finally setting off?\]
+
+
+## The route
+
+**San Ramao → Melide**
+
+- **Date:** July 26, 2026
+- **Route:** Camino Primitivo
+- **Distance:** 30 km (19 miles)
+
+\[Describe the day's walk, scenery, terrain, and weather.\]
+
+## Along the way
+
+\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
+## The journey begins
+
+\[Your opening paragraph goes here.\]
+
+![A photo from the first morning of the Camino. 
+
+::: {layout-ncol="3"}
+![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
+![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
+![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
+
+![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
+:::
+
+## Along the way
+
+\[Your story continues here.\]
+
+
+
+![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
+
+## Arriving in San Sebastián
+
+\[Where did you stay? What did you do that evening? What were your first impressions?\]
+
+
+::: {layout-ncol="2"}
+![water break](../images/day-01/IMG_0037.jpeg)
+![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
+:::
+
+::: {layout-ncol="2"}
+![most gorgeous sunset ever after a much needed shower](../images/day-01/IMG_0091.jpeg)
+![put on a looking alive face but wow i was tired](../images/day-01/IMG_0099.jpeg)
+:::
+
+
+## Looking back
+
+\[What do you remember most about your first day?\]

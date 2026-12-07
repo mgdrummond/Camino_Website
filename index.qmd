@@ -1,0 +1,24 @@
+---
+title: "The Camino"
+---
+
+![](images/camino-cover.jpg){width="100%"}
+
+# A journey along the Camino de Santiago
+
+A collection of places, people, photographs, and memories from my time walking the Camino.
+
+------------------------------------------------------------------------
+
+## The journey
+
+There is something special about spending your days walking from one place to another, carrying everything you need, and seeing where the trail takes you.
+
+This is a place to document that journey.
+
+## Explore
+
+- [Follow the route](map.qmd)
+- [Read the daily journal](posts.qmd)
+- [Browse the photographs](gallery.qmd)
+- [About the journey](about.qmd)

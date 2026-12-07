@@ -1,0 +1,88 @@
+---
+title: "Day 10: Pendueles to Nueva"
+date: 2026-07-12
+description: "an albergue to remember"
+categories:
+  - Camino del Norte
+---
+
+
+## The route
+
+**Pendueles → Nueva**
+
+- **Date:** July 12, 2026
+- **Route:** Camino del Norte
+- **Distance:** 35 km (22 miles)
+
+\[Describe the day's walk, scenery, terrain, and weather.\]
+
+## Along the way
+
+\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
+## The journey begins
+
+\[Your opening paragraph goes here.\]
+
+![A photo from the first morning of the Camino. 
+
+::: {layout-ncol="2"}
+![beautiful walk through fields at the start of the day](../images/day-10/IMG_1040.jpeg)
+![with lots of cute cows to keep us company (and the Picos de Europa in the back!)](../images/day-10/IMG_1046.jpeg)
+:::
+
+## Along the way
+
+\[Your story continues here.\]
+
+
+
+![then it turned into a gorgeous seaside cliff walk](../images/day-10/IMG_1060.jpeg)
+
+## Arriving in San Sebastián
+
+\[Where did you stay? What did you do that evening? What were your first impressions?\]
+
+::: {layout-ncol="2"}
+![water break](../images/day-10/IMG_1061.jpeg)
+
+![water break](../images/day-10/IMG_1089.jpeg)
+
+:::
+
+::: {layout-ncol="2"}
+![](../images/day-10/IMG_1065.jpeg)
+![stopped at a chocolateria of course](../images/day-10/IMG_1066.jpeg)
+
+![and getting fresh OJ any chance i get](../images/day-10/IMG_1068.jpeg)
+
+:::
+
+::: {layout-ncol="2"}
+
+![WALKED THROUGH THE TOWN OF POO](../images/day-10/670360836_18170136643410231_8362245387296464486_n.jpg)
+
+![PLAYA DE POO](../images/day-10/658759148_18139152370516137_3208000941444234594_n.jpg)
+
+:::
+
+::: {layout-ncol="2"}
+
+![and getting fresh OJ any chance i get](../images/day-10/IMG_1083.jpeg)
+
+![and getting fresh OJ any chance i get](../images/day-10/IMG_1085.jpeg)
+:::
+
+::: {layout-ncol="2"}
+
+![we stayed in a wagon](../images/day-10/IMG_1098.jpeg)
+
+![with cray cray instructions to get there](../images/day-10/IMG_1069.png)
+
+:::
+
+
+
+## Looking back
+
+\[What do you remember most about your first day?\]

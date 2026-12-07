@@ -1,0 +1,79 @@
+---
+title: "Day 3: San Sebastian to Zarautz"
+date: 2026-07-05
+description: "Back on the trail, more prepared this time"
+categories:
+  - Camino del Norte
+---
+
+## The journey begins
+
+\[What were you feeling that morning? What was it like finally setting off?\]
+
+
+## The route
+
+**San Sebastin → Zarautz**
+
+- **Date:** July 5, 2026
+- **Route:** Camino del Norte
+- **Distance:** 25 km (16 miles)
+
+\[Describe the day's walk, scenery, terrain, and weather.\]
+
+## Along the way
+
+\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
+## The journey begins
+
+\[Your opening paragraph goes here.\]
+
+![A photo from the first morning of the Camino. 
+
+::: {layout-ncol="3"}
+
+![signage & abandoned boots](../images/day-03/IMG_0467.jpeg)
+
+![met my first english speakers!](../images/day-03/IMG_0500.jpeg)
+
+![strikin a pose on da path](../images/day-03/IMG_0497.jpeg)
+
+:::
+
+## Along the way
+
+\[Your story continues here.\]
+
+
+
+![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-03/IMG_0033.jpeg)
+
+## Arriving in San Sebastián
+
+\[Where did you stay? What did you do that evening? What were your first impressions?\]
+
+
+
+![hi ocean!](../images/day-03/IMG_0447.jpeg)
+
+::: {layout-ncol="2"}
+
+![town called orio or somethin like that](../images/day-03/IMG_0503.jpeg)
+
+![gorgeous vinyard views](../images/day-03/IMG_0516.jpeg)
+
+:::
+
+::: {layout-ncol="2"}
+
+![hostel wasnt open so obviously i got icecream and sat on the beach!](../images/day-03/IMG_0527.jpeg)
+
+![big dinna for big walka](../images/day-03/IMG_0536.jpeg)
+
+
+:::
+
+
+## Looking back
+
+\[What do you remember most about your first day?\]

@@ -1,0 +1,23 @@
+
+---
+title: "The Journal"
+
+listing:
+  contents: posts
+  sort: "date"
+  type: default
+  fields: [date, title, description]
+  sort-ui: false
+  filter-ui: false
+
+---
+
+A day-by-day account of my Camino del Norte and Camino Primitivo — the places, people, landscapes, and little moments along the way.
+
+## The Journey
+
+Browse the stages of the journey below, from the Basque coast to Santiago de Compostela.
+
+::: {.content-visible when-format="html"}
+:::
+

@@ -1,0 +1,32 @@
+
+project:
+  type: website
+
+website:
+  title: "The Camino"
+  description: "A journey along the Camino de Santiago"
+  navbar:
+    background: "#F5F0E6"
+    foreground: "#493F35"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: map.qmd
+        text: The Route
+      - href: posts.qmd
+        text: Journal
+      - href: gallery.qmd
+        text: Photos
+      - href: about.qmd
+        text: About
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    page-layout: full
+    
+    
+execute:
+  echo: false

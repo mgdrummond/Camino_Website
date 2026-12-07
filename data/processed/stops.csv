@@ -1,0 +1,30 @@
+"stop_order","stop","route","notes","longitude","latitude"
+1,"Irun","Camino del Norte","",-1.78488512523472,43.3504060003906
+2,"San Sebastián","Camino del Norte","",-1.98423402383924,43.3162412792444
+3,"Zarautz","Camino del Norte","",-2.16769284568727,43.2875173352659
+4,"Deba","Camino del Norte","",-2.35150169581175,43.2975107431412
+5,"Markina-Xemein","Camino del Norte","",-2.49879344366491,43.274742057547
+6,"Mendata","Camino del Norte","",-2.63494094833732,43.2867533247918
+7,"Pozueta","Camino del Norte","",-2.72585853002965,43.302830401808
+8,"Bilbao","Camino del Norte","",-2.93179887346923,43.2670291140676
+9,"La Franca","Camino del Norte","Bus transfer from Bilbao",-4.57104164175689,43.3853514958173
+10,"Pendueles","Camino del Norte","",-4.63749445974827,43.3961643185467
+11,"Nueva","Camino del Norte","",-4.9445572681725,43.4238107688725
+12,"Duesos","Camino del Norte","",-5.20664337091148,43.4657396469265
+13,"Villaviciosa","Camino del Norte","",-5.424003303051,43.491720110178
+14,"Oviedo","Camino Primitivo","Bus transfer from Villaviciosa",-5.84387135691941,43.3670534659177
+15,"Paladín","Camino Primitivo","",-6.01423328742385,43.3996231947094
+16,"Cornellana","Camino Primitivo","",-6.15721321664751,43.4093976672739
+17,"La Espina","Camino Primitivo","",-6.33422585204244,43.3962960820645
+18,"Tineo","Camino Primitivo","",-6.41657411120832,43.333635488525
+19,"Colinas de Arriba","Camino Primitivo","",-6.59218286164105,43.313211388886
+20,"Berducedo","Camino Primitivo","",-6.76638127304614,43.2346636522561
+21,"Castro","Camino Primitivo","",-6.92140591330826,43.200274631381
+22,"A Fonsagrada","Camino Primitivo","",-7.0672622602433,43.1255328655243
+23,"O Cádavo","Camino Primitivo","",-7.24576653912663,43.015732364729
+24,"Lugo","Camino Primitivo","",-7.55012962035835,43.012835578993
+25,"San Romao","Camino Primitivo","",-7.74605325423181,42.9522360954434
+26,"Melide","Camino Primitivo","",-8.01719793118536,42.9150367062539
+27,"Ribadiso","Camino Primitivo","",-8.1307343300432,42.9309294652194
+28,"Santa Irene","Camino Primitivo","",-8.33230988122523,42.9168979916722
+29,"Santiago de Compostela","Camino Primitivo","",-8.54584028944373,42.8805269021541
