@@ -19,49 +19,68 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 26 km (17 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
+\ i hated oviedo
 
-## Along the way
+::: {layout-ncol="5"}
+![getting there was scary (big city w lots of highways on the outskirts)](../images/day-13/IMG_1372.jpeg)
 
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
+![it was stinky and crowded and raining and i failed at my jumpshot and i was super thirsty bc my albergue didnt have any water and apparently there's no water fountains in oviedo ](../images/day-13/IMG_1403.jpg)
 
-\[Your opening paragraph goes here.\]
+![this guy was fine](../images/day-13/IMG_1416.jpeg)
 
-![A photo from the first morning of the Camino. 
+![got YELLED at for trying to buy apricots and almost started crying](../images/day-13/IMG_1424.jpeg)
+
+![had to get a pic with mafalda despite my crazy grumpiness](../images/day-13/IMG_1377.jpeg)
+
+:::
 
 ::: {layout-ncol="3"}
-![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
-![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
+![i hiked as fast i could to gtfo of that place](../images/day-13/IMG_1425.jpeg)
 
-![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
+![finally back to nature](../images/day-13/IMG_1427.jpeg)
+
+![still pissed though](../images/day-13/IMG_1437.jpeg)
+
 :::
 
-## Along the way
+::: {layout-ncol="3"}
 
-\[Your story continues here.\]
+![deep breaths deep breaths](../images/day-13/IMG_1433.jpeg)
 
+![probably shouldve stopped for a massage but kinda freaky](../images/day-13/IMG_1430.jpeg)
 
+![aw look at the pretty flowers see?](../images/day-13/IMG_1435.jpeg)
 
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
-
-## Arriving in San Sebastián
-
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
-
-
-::: {layout-ncol="2"}
-![water break](../images/day-01/IMG_0037.jpeg)
-![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
-:::
-
-::: {layout-ncol="2"}
-![most gorgeous sunset ever after a much needed shower](../images/day-01/IMG_0091.jpeg)
-![put on a looking alive face but wow i was tired](../images/day-01/IMG_0099.jpeg)
 :::
 
 
-## Looking back
+::: {layout-ncol="3"}
 
-\[What do you remember most about your first day?\]
+![deep breaths deep breaths](../images/day-13/IMG_1433.jpeg)
+
+![probably shouldve stopped for a massage but kinda freaky](../images/day-13/IMG_1430.jpeg)
+
+![aw look at the pretty flowers see?](../images/day-13/IMG_1435.jpeg)
+
+:::
+
+::: {layout-ncol="3"}
+
+![lots of space to calm down](../images/day-13/IMG_1434.jpeg)
+
+![any moment now](../images/day-13/IMG_1436.jpeg)
+
+![a little better](../images/day-13/IMG_1438.jpeg)
+
+:::
+
+::: {layout-ncol="3"}
+
+![maybe i just need some food](../images/day-13/IMG_1441.jpeg)
+
+![and some nice people to talk to](../images/day-13/IMG_1442.jpeg)
+
+![and this big cachopo which is just layers of meat and cheese stacked up and then fried... cant be bad](../images/day-13/IMG_1443.jpeg)
+
+:::
+

@@ -30,38 +30,50 @@ categories:
 
 ![A photo from the first morning of the Camino. 
 
+::: {layout-ncol="4"}
+![leavin town!](../images/day-12/IMG_1245.jpeg)
+![sorry to wake up the kitties](../images/day-12/IMG_1246.jpeg)
+![looking back on the hills i walked yesterday](../images/day-12/IMG_1248.jpeg)
+
+![see, i'm way better at self timer jump shots by now](../images/day-12/IMG_1293.jpg)
+
+:::
+
+\ today is my last day on the coast before heading inland. and walking past La Isla, i went to look at the ocean one more time but then couldn't resist getting in. not the smartest thing, first thing in the morning to fill your socks with sand and soak your clothes but what was i supposed to do?
+
 ::: {layout-ncol="3"}
-![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
-![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
 
-![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
-:::
+![pic from the water](../images/day-12/IMG_1318.jpeg)
 
-## Along the way
+![happy!](../images/day-12/IMG_1315.jpeg)
 
-\[Your story continues here.\]
+![always hoping no one steals all my worldly belongings from the beach (pants and all)](../images/day-12/IMG_1345.jpeg)
 
-
-
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
-
-## Arriving in San Sebastián
-
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
-
-
-::: {layout-ncol="2"}
-![water break](../images/day-01/IMG_0037.jpeg)
-![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
 :::
 
 ::: {layout-ncol="2"}
-![most gorgeous sunset ever after a much needed shower](../images/day-01/IMG_0091.jpeg)
-![put on a looking alive face but wow i was tired](../images/day-01/IMG_0099.jpeg)
+
+![inland we go! back to corn country!](../images/day-12/IMG_1347.jpeg)
+
+![ran into my friends Treasure and Jacob and we walked a lot of the day together](../images/day-12/IMG_1351.jpeg)
+
+:::
+
+::: {layout-ncol="3"}
+
+![a very helpful arrow to the door of the apartment i was staying at ( a two person albergue out of a woman's apartment)](../images/day-12/IMG_1355.jpeg)
+
+![a super cute place except there was no running water ](../images/day-12/IMG_1358.jpeg)
+
+![so i was very sweaty and thirsty but what are ya gonna do?](../images/day-12/IMG_1364.jpeg)
+
 :::
 
 
-## Looking back
+::: {layout-ncol="2"}
 
-\[What do you remember most about your first day?\]
+![me and __ at dinner (not my fave, hard boiled eggs and the most flavorless veggie purree i ever did taste) but very nice chatty hostess](../images/day-12/33f7c748-6cce-4d03-8c28-d6b4ca1f176b.jpg)
+
+![it was a new moon which sent the tide in the opposite direction, flooding the field across the road from the house! had a tricky time picking up on all this in spanish but i got the gist ](../images/day-12/IMG_1370.jpeg)
+
+:::

@@ -31,37 +31,136 @@ categories:
 ![A photo from the first morning of the Camino. 
 
 ::: {layout-ncol="3"}
-![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
-![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
 
-![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
+![gorgeous stream we backtracked on from casa gypsy wagon](../images/day-11/IMG_1108.jpeg)
+
+![pretty cliff above the cow pasture we walked through](../images/day-11/IMG_1109.jpeg)
+
+![a lot of pictures of Isa's backpack today](../images/day-11/IMG_1112.jpeg)
+
 :::
+
+
+:::{layout-ncol=4}
+
+![big churches and small](../images/day-11/IMG_1116.jpeg)
+
+![big churches and small](../images/day-11/IMG_1121.jpeg)
+
+![big churches and small](../images/day-11/IMG_1118.jpeg)
+
+![big churches and small](../images/day-11/IMG_1119.jpeg)
+
+:::
+
+
+:::{layout-ncol=2}
+
+![hop hop hop](../images/day-11/d4a07827-16f4-47d0-bb35-67fae2a03d5f.jpg)
+
+![emerging from the woods](../images/day-11/87bb93cc-6c6a-442e-9df9-b5190921dd86.jpg)
+
+
+:::
+
+
+:::{layout-ncol=4}
+
+![we got lost in the maze of cuerres](../images/day-11/IMG_1122.jpeg)
+
+![attempted a shortcut through the woods](../images/day-11/IMG_1126.jpeg)
+
+![which turned out to be a very long cut](../images/day-11/IMG_1125.jpeg)
+
+![lots of stream hopping](../images/day-11/IMG_1128.jpeg)
+
+:::
+
 
 ## Along the way
 
-\[Your story continues here.\]
+\ once we escaped cuerres and got back to the coast, this section was just stunningly beautiful
 
 
+::: {layout-ncol="3"}
 
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
+![water break](../images/day-11/IMG_1130.jpeg)
 
-## Arriving in San Sebastián
+![magical fairy path but also the exact location i almost broke down](../images/day-11/IMG_1135.jpeg)
 
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
+![magical fairy path but also the exact location i almost broke down](../images/day-11/IMG_1141.jpeg)
 
-
-::: {layout-ncol="2"}
-![water break](../images/day-01/IMG_0037.jpeg)
-![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
 :::
 
-::: {layout-ncol="2"}
-![most gorgeous sunset ever after a much needed shower](../images/day-01/IMG_0091.jpeg)
-![put on a looking alive face but wow i was tired](../images/day-01/IMG_0099.jpeg)
+::: {layout-ncol="3"}
+
+![i was drooling](../images/day-11/IMG_1143.jpeg)
+
+![___ was running toward wifi bc he had a business call and i was trying to keep up but also soak up every vista](../images/day-11/IMG_1145.jpeg)
+
+![more more more](../images/day-11/IMG_1149.jpeg)
+
 :::
 
 
-## Looking back
+::: {layout-ncol="3"}
 
-\[What do you remember most about your first day?\]
+![with the picos de europa in the background](../images/day-11/IMG_1152.jpeg)
+
+![](../images/day-11/IMG_1156.jpeg)
+
+![Jonas finding another "shortcut" (crazy bushwacking)](../images/day-11/IMG_1158.jpeg)
+
+![me stuck in the weeds, not so sure about his shortcuts](../images/day-11/IMG_1161.jpeg)
+
+:::
+
+
+::: {layout-ncol="5"}
+
+![gorgeous](../images/day-11/IMG_1171.jpeg)
+
+![gorgeous](../images/day-11/IMG_1172.jpeg)
+
+![gorgeous](../images/day-11/IMG_1175.jpeg)
+
+![horz](../images/day-11/IMG_1178.jpeg)
+
+![Lisa taking a short cut across someone's farm. the oklahoman in me was scared we would get shot but she told me this was a very american way of thinking and that it was totally fine...](../images/day-11/IMG_1182.jpeg)
+
+:::
+
+::: {layout-ncol="3"}
+
+![made it to ribadesella and stopped at a panaderia for some snackies and a break on the boardwalk](../images/day-11/IMG_1184.jpeg)
+
+![here i left jonas and lisa behind (love-bird camping incoming) so lots of selfies. now hehe ](../images/day-11/IMG_1195.jpeg)
+
+![what else is a girl to do walking alone?](../images/day-11/IMG_1204.jpeg)
+
+:::
+
+
+::: {layout-ncol="4"}
+
+![some arrows ](../images/day-11/IMG_1207.jpeg)
+
+![and views](../images/day-11/IMG_1208.jpeg)
+
+![and more arrows and views](../images/day-11/IMG_1211.jpeg)
+
+![soooo stunning](../images/day-11/IMG_1217.jpeg)
+
+:::
+
+::: {layout-ncol="4"}
+
+![getting into town](../images/day-11/IMG_1226.jpeg)
+
+![this collie was greeting pilgrims to the albergue](../images/day-11/IMG_1230.jpeg)
+
+![example of albergue rules and expectations](../images/day-11/IMG_1234.jpeg)
+
+![rare example of a bathroom without stalls](../images/day-11/IMG_1235.jpeg)
+
+:::

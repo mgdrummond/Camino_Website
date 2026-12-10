@@ -2,7 +2,9 @@
 project:
   type: website
   output-dir: docs
-
+resources:
+    - CNAME
+    
 website:
   title: "The Camino"
   description: "A journey along the Camino de Santiago"
