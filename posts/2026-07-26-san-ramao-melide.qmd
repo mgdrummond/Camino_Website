@@ -23,21 +23,21 @@ categories:
 
 ::: {layout-ncol="4"}
 
-![](../images/day-22/IMG_2252.jpeg)
+![](../images/day-24/IMG_2252.jpeg)
 
-![](../images/day-22/IMG_2253.jpeg)
+![](../images/day-24/IMG_2253.jpeg)
 
-![](../images/day-22/IMG_2254.jpeg)
+![](../images/day-24/IMG_2254.jpeg)
 
-![](../images/day-22/IMG_2259.jpg)
+![](../images/day-24/IMG_2259.jpg)
 
 :::
 
 ::: {layout-ncol="2"}
 
-![not doing well](../images/day-22/IMG_2256.jpeg)
+![not doing well](../images/day-24/IMG_2256.jpeg)
 
-![meanwhile i get a text from friends a day behind me who got familiar with the same kitty!](../images/day-22/2f88ffc2-9613-47f8-a2d0-63797e74e317.jpg)
+![meanwhile i get a text from friends a day behind me who got familiar with the same kitty!](../images/day-24/2f88ffc2-9613-47f8-a2d0-63797e74e317.jpg)
 
 :::
 
@@ -45,11 +45,11 @@ categories:
 
 ::: {layout-ncol="3"}
 
-![naturally the clinic for pilgrims was closed](../images/day-22/IMG_2260.jpeg)
+![naturally the clinic for pilgrims was closed](../images/day-24/IMG_2260.jpeg)
 
-![so i took a trip to the local hospital](../images/day-22/IMG_2265.jpeg)
+![so i took a trip to the local hospital](../images/day-24/IMG_2265.jpeg)
 
-![yay google translate, boo acute gastroenteritus!](../images/day-22/IMG_2262.jpeg)
+![yay google translate, boo acute gastroenteritus!](../images/day-24/IMG_2262.jpeg)
 
 :::
 
@@ -59,17 +59,17 @@ categories:
 
 ::: {layout-ncol="2"}
 
-![ignored the doctor's eating advise and got a steak](../images/day-22/IMG_2270.jpeg)
+![ignored the doctor's eating advise and got a steak](../images/day-24/IMG_2270.jpeg)
 
-![](../images/day-22/IMG_2273.jpeg)
+![](../images/day-24/IMG_2273.jpeg)
 
 :::
 
 ::: {layout-ncol="2"}
 
-![the view from my restaurant](../images/day-22/IMG_2269.jpeg)
+![the view from my restaurant](../images/day-24/IMG_2269.jpeg)
 
-![the view from my albergue's patio](../images/day-22/IMG_2275.jpeg)
+![the view from my albergue's patio](../images/day-24/IMG_2275.jpeg)
 
 :::
 

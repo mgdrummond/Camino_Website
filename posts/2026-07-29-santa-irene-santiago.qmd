@@ -20,9 +20,9 @@ categories:
 
 ![](../images/day-27/IMG_2346.jpeg)
 
-![](../images/day-27/IMG_2347.jpg)
+![](../images/day-27/IMG_2347.jpeg)
 
-![](../images/day-27/IMG_2348.jpg)
+![](../images/day-27/IMG_2348.jpeg)
 
 :::
 
@@ -40,7 +40,7 @@ categories:
 
 ::: {layout-ncol="2"}
 
-![](../images/day-27/IMG_3634.jpeg)
+![](../images/day-27/IMG_3634.jpg)
 
 ![](../images/day-27/IMG_3635.jpg)
 
@@ -48,16 +48,16 @@ categories:
 
 \ we took some pictures and then just collapsed and stayed sweltering in the sun for ages in front of the cathedral, watching other pilgrims come in and celebrate \
 
-![](../images/day-27/IMG_0565.jpeg)
+![](../images/day-27/IMG_0565.jpg)
 
 
 ::: {layout-ncol="3"}
 
-![](../images/day-27/IMG_2367.jpg)
+![](../images/day-27/IMG_2367.jpeg)
 
 ![tinto de verano of course](../images/day-27/af22ceca-3d68-4ab4-928d-255a95826a51.jpg)
 
-![](../images/day-27/IMG_2378.jpg)
+![](../images/day-27/IMG_2378.jpeg)
 
 :::
 
@@ -65,11 +65,11 @@ categories:
 
 ::: {layout-ncol="3"}
 
-![](../images/day-27/IMG_3643.jpeg)
+![](../images/day-27/IMG_3643.jpg)
 
 ![](../images/day-27/IMG_0578.jpg)
 
-![](../images/day-27/6EB2E905-0DDF-4394-89C9-602781B2EFB6.JPG)
+![](../images/day-27/6EB2E905-0DDF-4394-89C9-602781B2EFB6.jpg)
 
 :::
 
@@ -77,9 +77,9 @@ categories:
 
 ::: {layout-ncol="3"}
 
-![](../images/day-27/9DB1583F-FFCA-4509-AD6A-866C308B0820.JPG)
+![](../images/day-27/9DB1583F-FFCA-4509-AD6A-866C308B0820.jpg)
 
-![](../images/day-27/IMG_2380.jpg)
+![](../images/day-27/IMG_2380.jpeg)
 
 ![](../images/day-27/IMG_2382.jpeg)
 
@@ -89,11 +89,11 @@ categories:
 
 ::: {layout-ncol="3"}
 
-![](../images/day-27/IMG_0601.jpeg)
+![](../images/day-27/IMG_0601.jpg)
 
-![](../images/day-27/AA5AEF9B-1CD6-4314-8CD4-8BFEDE784C81.JPG)
+![](../images/day-27/AA5AEF9B-1CD6-4314-8CD4-8BFEDE784C81.jpg)
 
-![](../images/day-27/AE1A1EBD-936A-4F26-A725-C949148815B6.JPG)
+![](../images/day-27/AE1A1EBD-936A-4F26-A725-C949148815B6.jpg)
 
 :::
 
