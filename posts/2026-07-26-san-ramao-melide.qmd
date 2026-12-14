@@ -19,46 +19,58 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 30 km (19 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
+\ remember how i said there were more horreos \ 
 
-## Along the way
+::: {layout-ncol="4"}
 
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
+![](../images/day-22/IMG_2252.jpeg)
 
-\[Your opening paragraph goes here.\]
+![](../images/day-22/IMG_2253.jpeg)
 
-![A photo from the first morning of the Camino. 
+![](../images/day-22/IMG_2254.jpeg)
+
+![](../images/day-22/IMG_2259.jpg)
+
+:::
+
+::: {layout-ncol="2"}
+
+![not doing well](../images/day-22/IMG_2256.jpeg)
+
+![meanwhile i get a text from friends a day behind me who got familiar with the same kitty!](../images/day-22/2f88ffc2-9613-47f8-a2d0-63797e74e317.jpg)
+
+:::
+
+\ my whole goal for the day was to get to Melide (a decent sized town) where they might have a doctor i can see
 
 ::: {layout-ncol="3"}
-![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
-![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
 
-![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
+![naturally the clinic for pilgrims was closed](../images/day-22/IMG_2260.jpeg)
+
+![so i took a trip to the local hospital](../images/day-22/IMG_2265.jpeg)
+
+![yay google translate, boo acute gastroenteritus!](../images/day-22/IMG_2262.jpeg)
+
 :::
 
-## Along the way
+\ i was surprised to learn that no one at the hospital spoke english, so broken spanish doctors appointment for me! the american in me was also shocked that it was FREE, wow i love universal healthcare\ 
 
-\[Your story continues here.\]
-
-
-
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
-
-## Arriving in San Sebastián
-
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
-
+\ after all that effort to find a doctor what magic medicine did they give me you ask??? they told me to stay hydrated >:( 
 
 ::: {layout-ncol="2"}
-![water break](../images/day-01/IMG_0037.jpeg)
-![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
+
+![ignored the doctor's eating advise and got a steak](../images/day-22/IMG_2270.jpeg)
+
+![](../images/day-22/IMG_2273.jpeg)
+
 :::
 
 ::: {layout-ncol="2"}
-![most gorgeous sunset ever after a much needed shower](../images/day-01/IMG_0091.jpeg)
-![put on a looking alive face but wow i was tired](../images/day-01/IMG_0099.jpeg)
+
+![the view from my restaurant](../images/day-22/IMG_2269.jpeg)
+
+![the view from my albergue's patio](../images/day-22/IMG_2275.jpeg)
+
 :::
 
 [← Previous Day](2026-07-25-lugo-san-ramao.qmd) | [Next Day →](2026-07-27-melide-ribadiso.qmd)

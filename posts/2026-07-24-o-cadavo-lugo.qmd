@@ -6,11 +6,6 @@ categories:
   - Camino Primitivo
 ---
 
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
-
-
 ## The route
 
 **O Cadavo → Lugo**
@@ -19,46 +14,77 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 35 km (22 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
 
-## Along the way
+::: {layout-ncol="4"}
 
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
+![felt a real kinship with this wiggin snail that morning](../images/day-22/IMG_2168.jpeg)
 
-\[Your opening paragraph goes here.\]
+![another foggy start to the day](../images/day-22/IMG_2170.jpeg)
 
-![A photo from the first morning of the Camino. 
+![one of many many churches i tried to get in but was locked](../images/day-22/IMG_2175.jpeg)
+
+![this nice pig offered me some encouragement](../images/day-22/IMG_2179.jpg)
+
+:::
+
+\ then the sun came out! \
+
+::: {layout-ncol="4"}
+
+![i walked by so much freaking corn this month](../images/day-22/IMG_2181.jpeg)
+
+![beautiful trees](../images/day-22/IMG_2183.jpeg)
+
+![luckily you can be sick AND appreciate good lighting at the same time](../images/day-22/IMG_2186.jpeg)
+
+![always yellow arrows](../images/day-22/IMG_2190.jpg)
+
+:::
+
+\ then my sick really caught up with me. suddenly i couldn't take another step and just collaposed on the side of the road. told my buddies to keep on keepin on
 
 ::: {layout-ncol="3"}
-![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
-![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
 
-![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
+![it's a bad sign when the shoes come off](../images/day-22/IMG_2191.jpeg)
+
+![feeling terrible](../images/day-22/IMG_2194.jpeg)
+
+![gotta keep on walking anyway](../images/day-22/IMG_2199.jpeg)
+
 :::
 
-## Along the way
+::: {layout-ncol="4"}
 
-\[Your story continues here.\]
+![on the edge of town](../images/day-22/IMG_2200.jpeg)
 
+![gotta stop to appreciate the stonework every now and then](../images/day-22/IMG_2202.jpeg)
 
+![of course the camino has you go down and around and back up instead of across the very helpful bridge to town](../images/day-22/IMG_2203.jpeg)
 
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
+![100 km to go!](../images/day-22/IMG_2204.jpg)
 
-## Arriving in San Sebastián
-
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
-
-
-::: {layout-ncol="2"}
-![water break](../images/day-01/IMG_0037.jpeg)
-![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
 :::
 
-::: {layout-ncol="2"}
-![most gorgeous sunset ever after a much needed shower](../images/day-01/IMG_0091.jpeg)
-![put on a looking alive face but wow i was tired](../images/day-01/IMG_0099.jpeg)
+\ lugo is an important stage because it marks 100 km to santiago de compostela. many pilgrims start their journey here because to get the official pilgrimage certificate, all you need is to walk 100 km (approximately 5 days)
+
+\ i showered and collapsed in bed feeling totally dead. i rested for a while then went out in search of food \
+
+\ instead of food i got sucked into the amazing historic roman walled section of Lugo 
+
+::: {layout-ncol="5"}
+
+![somehow found the energy to do a tour of this cathedral](../images/day-22/IMG_2209.jpeg)
+
+![](../images/day-22/IMG_2211.jpeg)
+
+![](../images/day-22/IMG_2212.jpeg)
+
+![then went to a service at another](../images/day-22/IMG_2207.jpg)
+
+![a little too much chanting for my tastes](../images/day-22/IMG_2215.jpg)
+
 :::
+
+![then met up with my buddies for a night on the town](../images/day-22/IMG_2224.jpeg)
 
 [← Previous Day](2026-07-23-a-fonsagrada-o-cadavo.qmd) | [Next Day →](2026-07-25-lugo-san-ramao.qmd)

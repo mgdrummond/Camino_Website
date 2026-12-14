@@ -6,10 +6,6 @@ categories:
   - Camino Primitivo
 ---
 
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
-
 
 ## The route
 
@@ -19,46 +15,53 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 13 km (8 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
+\ i decided to do a short day and try to get some more rest. plus i wanted to stay at this ancient albergue by a river that was on the outskirts of arzua, the main stage where pilgrims stay \
 
-## Along the way
+::: {layout-ncol="2"}
 
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
+![](../images/day-25/IMG_2280.jpeg)
 
-\[Your opening paragraph goes here.\]
+![](../images/day-25/IMG_2281.jpg)
 
-![A photo from the first morning of the Camino. 
+:::
 
 ::: {layout-ncol="3"}
-![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
-![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
 
-![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
+![the bridge!](../images/day-25/IMG_2300.jpeg)
+
+![soaking my little feeties in the cold water](../images/day-25/IMG_2283.jpg)
+
+![drinking my little hydration drink the nurse told me to get](../images/day-25/IMG_2284.jpg)
+
 :::
 
-## Along the way
+\ the albergue campus \
 
-\[Your story continues here.\]
+::: {layout-ncol="5"}
 
+![ft my little yellow bag that comes out with me at night ](../images/day-25/IMG_2304.jpeg)
 
+![gorgeous old buildings](../images/day-25/IMG_2298.jpg)
 
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
+![can you spot the little bird taking a breather?](../images/day-25/IMG_2290.jpg)
 
-## Arriving in San Sebastián
+![part of the big old bunk room with classic plastic pilgrim mattresses](../images/day-25/IMG_2287.jpg)
 
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
+![another horreo](../images/day-25/IMG_2299.jpg)
 
-
-::: {layout-ncol="2"}
-![water break](../images/day-01/IMG_0037.jpeg)
-![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
 :::
 
-::: {layout-ncol="2"}
-![most gorgeous sunset ever after a much needed shower](../images/day-01/IMG_0091.jpeg)
-![put on a looking alive face but wow i was tired](../images/day-01/IMG_0099.jpeg)
+\ dinner! \
+
+::: {layout-ncol="3"}
+
+![mm beans, my roommates will love this](../images/day-25/IMG_2394.jpeg)
+
+![](../images/day-25/IMG_2295.jpg)
+
+![dessert!](../images/day-25/IMG_2297.jpg)
+
 :::
+
 
 [← Previous Day](2026-07-26-san-ramao-melide.qmd) | [Next Day →](2026-07-28-ribadiso-santa-irene.qmd)

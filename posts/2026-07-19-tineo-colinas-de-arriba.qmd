@@ -15,7 +15,7 @@ categories:
 - **Distance:** 25 km (16 miles)
 
 
-::: {layout-ncol="3"}
+::: {layout-ncol="2"}
 
 ![she is reborn!!!](../images/day-17/IMG_1601.jpeg)
 

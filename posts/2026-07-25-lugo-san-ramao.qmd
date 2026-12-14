@@ -6,11 +6,6 @@ categories:
   - Camino Primitivo
 ---
 
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
-
-
 ## The route
 
 **Lugo → San Ramao**
@@ -19,32 +14,44 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 23 km (15 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
 
-## Along the way
+::: {layout-ncol="4"}
 
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
+![first arrow of the day](../images/day-22/IMG_2229.jpeg)
 
-\[Your opening paragraph goes here.\]
+![out of the roman walls for the final time](../images/day-22/IMG_2231.jpeg)
 
-![A photo from the first morning of the Camino. 
+![out of Lugo i go](../images/day-22/IMG_2234.jpeg)
 
-::: {layout-ncol="3"}
-![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
-![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
+![i was taking a break on a bench when this cat jumped out of the bush behind me and snuggled right up -- he knew i needed a little loving today](../images/day-22/IMG_2237.jpg)
 
-![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
 :::
 
-## Along the way
+\ i was getting sick on the side of the road today and was just starting to get it through my heaad that i might actually be seriously sick
 
-\[Your story continues here.\]
+::: {layout-ncol="2"}
 
+![outskirts of Lugo](../images/day-23/IMG_2232.jpeg)
 
+![found this little pilgrim shelter just as a crazy downpour started -- felt pretty lucky ](../images/day-23/IMG_2242.jpeg)
 
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
+:::
+
+::: {layout-ncol="2"}
+
+![beautiful little church despite the horrible feeling in my tum](../images/day-23/IMG_2244.jpeg)
+
+![this is the galician version of the larger asturian horreos i'd seen -- also for storing corn. lots more to come! ](../images/day-23/IMG_2245.jpeg)
+
+:::
+
+::: {layout-ncol="2"}
+
+![was excited to see this review from my blabla driver lol](../images/day-23/IMG_2249.jpeg)
+
+![my albergue! a cute spot but unfortunately i spent most of my time here googling nearest doctors and how to say stomach cramps in spanish , and avoiding the big group of teenage boys that filled the place](../images/day-23/IMG_2250.jpeg)
+
+:::
 
 ## Arriving in San Sebastián
 
@@ -52,13 +59,13 @@ categories:
 
 
 ::: {layout-ncol="2"}
-![water break](../images/day-01/IMG_0037.jpeg)
-![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
+![water break](../images/day-23/IMG_0037.jpeg)
+![magical fairy path but also the exact location i almost broke down](../images/day-23/IMG_0064.jpeg)
 :::
 
 ::: {layout-ncol="2"}
-![most gorgeous sunset ever after a much needed shower](../images/day-01/IMG_0091.jpeg)
-![put on a looking alive face but wow i was tired](../images/day-01/IMG_0099.jpeg)
+![most gorgeous sunset ever after a much needed shower](../images/day-23/IMG_0091.jpeg)
+![put on a looking alive face but wow i was tired](../images/day-23/IMG_0099.jpeg)
 :::
 
 [← Previous Day](2026-07-24-o-cadavo-lugo.qmd) | [Next Day →](2026-07-26-san-ramao-melide.qmd)

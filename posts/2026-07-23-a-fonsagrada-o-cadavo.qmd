@@ -8,7 +8,7 @@ categories:
 
 ## The journey begins
 
-\[What were you feeling that morning? What was it like finally setting off?\]
+\ a fonsagrada to o cadavo -- who came up with these names?? \
 
 
 ## The route
@@ -21,44 +21,69 @@ categories:
 
 \[Describe the day's walk, scenery, terrain, and weather.\]
 
-## Along the way
-
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
-
-\[Your opening paragraph goes here.\]
-
-![A photo from the first morning of the Camino. 
 
 ::: {layout-ncol="3"}
-![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
-![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
 
-![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
+![it was super foggy walking out of town in the morning](../images/day-21/IMG_2048.jpeg)
+
+![i felt terrible ](../images/day-21/IMG_2051.jpeg)
+
+![so foggy!](../images/day-21/IMG_2056.jpeg)
+
 :::
 
-## Along the way
+::: {layout-ncol="4"}
 
-\[Your story continues here.\]
+![foggy woods](../images/day-21/IMG_2060.jpeg)
 
+![foggy trees](../images/day-21/IMG_2061.jpeg)
 
+![foggy calves](../images/day-21/IMG_2067.jpeg)
 
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
+![foggy australian eucalyptus](../images/day-21/IMG_2069.jpeg)
 
-## Arriving in San Sebastián
-
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
-
-
-::: {layout-ncol="2"}
-![water break](../images/day-01/IMG_0037.jpeg)
-![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
 :::
 
 ::: {layout-ncol="2"}
-![most gorgeous sunset ever after a much needed shower](../images/day-01/IMG_0091.jpeg)
-![put on a looking alive face but wow i was tired](../images/day-01/IMG_0099.jpeg)
+
+![foggy snack break at abandoned building](../images/day-21/IMG_2073.jpeg)
+
+![foggy tough look to scare away any ghosts ](../images/day-21/IMG_2075.jpg)
+
 :::
+
+::: {layout-ncol="2"}
+
+![oops another treat](../images/day-21/IMG_2134.jpeg)
+
+![i walked the second half of the day with ___ from budapest and made me want to visit](../images/day-21/IMG_2136.jpeg)
+
+:::
+
+::: {layout-ncol="3"}
+
+![sometimes it looked like this](../images/day-21/IMG_2147.jpeg)
+
+![sometimes it looked like this](../images/day-21/IMG_2148.jpeg)
+
+![sometimes you walk into the wrong albergue (i knew it looked too fancy...)](../images/day-21/IMG_2149.jpeg)
+
+:::
+
+\ a classic evening routine (minus the laundry)
+
+::: {layout-ncol="4"}
+
+![i ate a lot of flat peaches](../images/day-21/IMG_2151.jpeg)
+
+![planned my route for the following day](../images/day-21/IMG_2156.png)
+
+![took care of my blisters](../images/day-21/IMG_2157.jpeg)
+
+![solo dinner on the town at a super weird restaurant](../images/day-21/IMG_2161.jpeg)
+
+:::
+
+\ unfortunately i got pretty sick that night and had a terrible sleep. i was still telling myself it was a hangover but this was wishful thinking \
 
 [← Previous Day](2026-07-22-castro-a-fonsagrada.qmd) | [Next Day →](2026-07-24-o-cadavo-lugo.qmd)

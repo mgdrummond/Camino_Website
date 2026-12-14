@@ -6,10 +6,6 @@ categories:
   - Camino Primitivo
 ---
 
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
-
 
 ## The route
 
@@ -19,46 +15,131 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 23 km (15 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
+\ La Ruta de los Hospitales is considered the most intense part of the primitivo trail because of how exposed you are. walking ridgelines for fifteen miles there are no towns, water fountains, tree cover, services, or places to rest. there is a lower route you can take instead that is advised in poor weather. we got close to having to take that path, but instead we braved crazy winds and dense fog and walked the ridge.\]
 
-## Along the way
-
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
-
-\[Your opening paragraph goes here.\]
-
-![A photo from the first morning of the Camino. 
 
 ::: {layout-ncol="3"}
-![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
-![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
 
-![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
+![](../images/day-18/IMG_1697.jpeg)
+
+![fog city](../images/day-18/IMG_1698.jpeg)
+
+![](../images/day-18/IMG_1707.jpeg)
 :::
 
-## Along the way
+\ it was so foggy i lost the path a couple times because i couldn't see the yellow arrows
 
-\[Your story continues here.\]
+::: {layout-ncol="4"}
 
+![these horses freaked me out bc they jumped right out of the fog](../images/day-18/IMG_1715.jpeg)
 
+![the occassional alter, made extra spooky in the mist](../images/day-18/IMG_1723.jpeg)
 
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
+![sure, just put skulls wherever](../images/day-18/IMG_1722.jpg)
 
-## Arriving in San Sebastián
+![i could only see about 15 feet in front of me](../images/day-18/IMG_1724.jpg)
 
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
+:::
 
+\ it's called los hospitales because you pass the ruins of three ancient albergues (which used to be called hospitals, since they provided medical care to pilgrims). They're telling of how treacherous this part of the path used to be, especially in times of bad weather. Pilgrims would take shelter for days at these albergues to recover injuries and sicknesses \
+
+\ only a few stones here and there are left of two of the hospitales sites, but one (shown below) still holds up. it's pretty cramped in there and lots of spiders.
 
 ::: {layout-ncol="2"}
-![water break](../images/day-01/IMG_0037.jpeg)
-![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
+
+![](../images/day-18/IMG_1704.jpeg)
+
+![one of the three abandoned hospitales](../images/day-18/IMG_1728.jpeg)
+
+:::
+
+\ here i went off trail to find the actual peak of el pozobal bc i'm from colorado and what else am i supposed to do
+
+::: {layout-ncol="3"}
+
+![at the tippy top!](../images/day-18/IMG_1738.jpeg)
+
+![i take this to mean no one else had been there since 2008](../images/day-18/IMG_1736.jpeg)
+
+![jump shot on scree a mile off trail was not a smart idea but hey](../images/day-18/IMG_1783.jpeg)
+
+:::
+
+::: {layout-ncol="4"}
+
+![the sun started peeking out!](../images/day-18/IMG_1806.jpeg)
+
+![had to share the path with lots of cows](../images/day-18/IMG_1808.jpeg)
+
+![one of my friends caught that same moment from afar ](../images/day-18/9db895fa-3aa0-48bd-aa5d-652761a9ded8.jpg)
+
+![passed some wild horses and this colt came right up to me and just stared- special little moment](../images/day-18/IMG_1835.jpeg)
+
 :::
 
 ::: {layout-ncol="2"}
-![most gorgeous sunset ever after a much needed shower](../images/day-01/IMG_0091.jpeg)
-![put on a looking alive face but wow i was tired](../images/day-01/IMG_0099.jpeg)
+
+![](../images/day-18/IMG_1813.jpeg)
+
+![](../images/day-18/IMG_1840.jpeg)
+
+:::
+
+::: {layout-ncol="3"}
+
+![mooo](../images/day-18/IMG_1845.jpeg)
+
+![lunch break right as the sun came out!](../images/day-18/IMG_1856.jpeg)
+
+![](../images/day-18/IMG_1865.jpeg)
+
+:::
+
+::: {layout-ncol=2}
+
+![not too shabby](../images/day-18/IMG_1858.jpeg)
+
+![here i ran into my italian (and one spaniard!) buddies as they stopped for lunch and we hiked the rest of the day together](..images/day-18/665113eb-7454-4c14-b0b3-ccbcd981c054.jpg)
+
+:::
+
+::: {layout-ncol=2}
+
+![gang gang!](../images/day-18/70b7ddde-f1a3-46f5-990b-f51d6d592694.jpg)
+
+![](..images/day-18/860ae749-3b5d-4c0b-a3f0-3310c24125bc.jpg)
+
+:::
+
+
+::: {layout-ncol="3"}
+
+![they did bag transfers and it pained me to see their tiny backpacks](../images/day-18/IMG_1869.jpeg)
+
+![happy to have made it out of los hospitales!](../images/day-18/IMG_1876.jpeg)
+
+![and back down into tree cover](../images/day-18/30b3d54e-d7d5-480f-b6ef-4bae210aac08.jpg)
+
+:::
+
+::: {layout-ncol="3"}
+
+![checked into a weird basement albergue where the lights turned off when i was in the shower](../images/day-18/IMG_1880.jpeg)
+
+![time for the less glamorous daily chores of a pilgrim](../images/day-18/IMG_1883.jpeg)
+
+![spoiler alert, it was not sunny enough to dry my clothes](../images/day-18/IMG_1884.jpeg)
+
+:::
+
+::: {layout-ncol="3"}
+
+![i sat in this church and journaled for a while and loved the big ass tractors that were dwarfing it](../images/day-18/IMG_1885.jpeg)
+
+![makes this patch of grass look so cozy](../images/day-18/IMG_1890.jpeg)
+
+![dinner of champions](../images/day-18/IMG_1892.jpeg)
+
 :::
 
 [← Previous Day](2026-07-19-tineo-colinas-de-arriba.qmd) | [Next Day →](2026-07-21-berducedo-castro.qmd)

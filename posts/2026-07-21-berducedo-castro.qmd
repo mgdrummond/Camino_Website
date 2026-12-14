@@ -6,10 +6,6 @@ categories:
   - Camino Primitivo
 ---
 
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
-
 
 ## The route
 
@@ -19,46 +15,85 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 29 km (18 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
 
-## Along the way
+::: {layout-ncol="2"}
 
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
+![walked past my little church again](../images/day-19/IMG_1911.jpeg)
 
-\[Your opening paragraph goes here.\]
+![and somebody with a little more sun on their clothes than me](../images/day-19/IMG_1912.jpeg)
 
-![A photo from the first morning of the Camino. 
+:::
+
+
+::: {layout-ncol="4"}
+
+![more rolling hills](../images/day-19/IMG_1913.jpeg)
+
+![slug](../images/day-19/IMG_1919.jpeg)
+
+![that slug probably heading for Grand Slime](../images/day-19/IMG_1920.jpeg)
+
+![spent like 5 hours today trying to learn to whistle -- these trees heard a lot of sputtering](../images/day-19/IMG_1922.jpeg)
+
+:::
 
 ::: {layout-ncol="3"}
-![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
-![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
 
-![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
+![met up with some buddies, looking down on the reservoir we were about to walk down (and down and down) to](../images/day-19/IMG_1938.jpeg)
+
+![so far down](../images/day-19/IMG_1939.jpeg)
+
+![even got to go through some weird little tunnels](../images/day-19/IMG_1948.jpeg)
+
 :::
 
-## Along the way
+::: {layout-ncol="4"}
 
-\[Your story continues here.\]
+![we made it!!](../images/day-19/IMG_1956.jpeg)
 
+![titanic moment](../images/day-19/IMG_1959.jpeg)
 
+![next time i'll take the slide](../images/day-19/IMG_1963.jpeg)
 
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
+![got to tell a lot of dam jokes, which the europeans loved](../images/day-19/IMG_1968.jpeg)
 
-## Arriving in San Sebastián
-
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
-
-
-::: {layout-ncol="2"}
-![water break](../images/day-01/IMG_0037.jpeg)
-![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
 :::
 
-::: {layout-ncol="2"}
-![most gorgeous sunset ever after a much needed shower](../images/day-01/IMG_0091.jpeg)
-![put on a looking alive face but wow i was tired](../images/day-01/IMG_0099.jpeg)
+\ then surprise surprise, we had to walk back up the other side!\
+
+::: {layout-ncol="3"}
+
+![but luckily there was a cute restaurant halfway up ](../images/day-19/IMG_1973.jpeg)
+
+![with rejuvinating icecream](../images/day-19/IMG_1974.jpeg)
+
+![and tortilla (a classic pilgrim meal of potato and egg)](../images/day-19/IMG_1975.jpeg)
+
 :::
+
+\ made it to my albergue and took a jaunt around the tiny town (bc for whatever reason after i walk all day i arrive and want to go for another walk) \
+
+::: {layout-ncol="3"}
+
+![they had these cool rock fences](../images/day-19/IMG_1989.jpeg)
+
+![and an old chapel right next to the albergue](../images/day-19/IMG_1990.jpeg)
+
+![there she is!](../images/day-19/IMG_1991.jpeg)
+
+:::
+
+\ the albergue was pretty empty so i actually got a room to myself, it was incredible
+
+::: {layout-ncol="3"}
+
+![it was a classic old building with beautiful pastoral views](../images/day-19/IMG_1987.jpeg)
+
+![i tried an asturian classic, fabada. but they gave me enough to feed an army](../images/day-19/IMG_1993.jpeg)
+
+![and opposite proportions of the host's homemade wine hehe](../images/day-19/IMG_1995.jpeg)
+
+:::
+
 
 [← Previous Day](2026-07-20-colinas-de-arriba-berducedo.qmd) | [Next Day →](2026-07-22-castro-a-fonsagrada.qmd)

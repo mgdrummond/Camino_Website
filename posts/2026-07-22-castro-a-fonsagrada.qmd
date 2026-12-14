@@ -6,11 +6,6 @@ categories:
   - Camino Primitivo
 ---
 
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
-
-
 ## The route
 
 **Castro → A Fonsagrada**
@@ -19,46 +14,64 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 21 km (13 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
 
-## Along the way
+::: {layout-ncol="2"}
 
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
+![breakfast of champions](../images/day-20/IMG_2005.jpeg)
 
-\[Your opening paragraph goes here.\]
+![on da road](../images/day-20/IMG_2007.jpeg)
 
-![A photo from the first morning of the Camino. 
+:::
+
 
 ::: {layout-ncol="3"}
-![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
-![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
 
-![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
-:::
+![](../images/day-20/IMG_2009.jpeg)
 
-## Along the way
+![crossed out of asturias and into galicia!!](../images/day-20/IMG_2012.jpeg)
 
-\[Your story continues here.\]
+![proof](../images/day-20/IMG_2017.jpeg)
 
-
-
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
-
-## Arriving in San Sebastián
-
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
-
-
-::: {layout-ncol="2"}
-![water break](../images/day-01/IMG_0037.jpeg)
-![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
 :::
 
 ::: {layout-ncol="2"}
-![most gorgeous sunset ever after a much needed shower](../images/day-01/IMG_0091.jpeg)
-![put on a looking alive face but wow i was tired](../images/day-01/IMG_0099.jpeg)
+
+![epic croissants](../images/day-20/IMG_2014.jpeg)
+
+![only 166 kilometers to go!](../images/day-20/IMG_2020.jpeg)
+
+:::
+
+\ it was super hot today and i ran out of water the last few miles so i was desperate to get into town \
+
+::: {layout-ncol="2"}
+
+![at the albergue -- looking scary but we're all nice i promise](../images/day-20/95f881f8-40cf-47b6-a752-efa8ae82ff83.jpg)
+
+![went to a church service and got invited to read part of a pilgrim verse at the end of the service ](../images/day-20/IMG_2024.jpeg)
+
+:::
+
+::: {layout-ncol="4"}
+
+![we went out to a really nice dinner all together](../images/day-20/IMG_2027.jpeg)
+
+![awkward table picture ](../images/day-20/80ec8cbe-a59a-4a8f-8d5d-f3e40afa945d.jpg)
+
+![cuties](../images/day-20/IMG_2029.jpeg)
+
+![way too much fabada and wine](../images/day-20/50ac871a-7ede-4a8c-861d-c4638aa63335.jpg)
+
+:::
+
+\ stayed out too late and drank too much 
+
+::: {layout-ncol="2"}
+
+![but got to see the town asleep](../images/day-20/IMG_2033.jpeg)
+
+![and this cat about to make an epic getaway on his bike](../images/day-20/IMG_2045.jpeg)
+
 :::
 
 [← Previous Day](2026-07-21-berducedo-castro.qmd) | [Next Day →](2026-07-23-a-fonsagrada-o-cadavo.qmd)
