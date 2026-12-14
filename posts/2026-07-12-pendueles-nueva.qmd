@@ -84,7 +84,4 @@ categories:
 :::
 
 
-
-## Looking back
-
-\[What do you remember most about your first day?\]
+[← Previous Day](2026-07-11-bilbao-pendueles.qmd) | [Next Day →](2026-07-13-nueva-duesos.qmd)

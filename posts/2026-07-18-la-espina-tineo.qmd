@@ -92,3 +92,5 @@ categories:
 ![the gear](../images/day-16/IMG_1598.jpeg)
 
 :::
+
+[← Previous Day](2026-07-17-cornellana-la-espina.qmd) | [Next Day →](2026-07-19-tineo-colinas-de-arriba.qmd)

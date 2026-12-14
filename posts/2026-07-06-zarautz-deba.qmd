@@ -66,10 +66,4 @@ categories:
 
 :::
 
-## Arriving in San Sebastián
-
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
-
-## Looking back
-
-\[What do you remember most about your first day?\]
+[← Previous Day](2026-07-05-san-sebastian-zarautz.qmd) | [Next Day →](2026-07-07-deba-markina-xemein.qmd)

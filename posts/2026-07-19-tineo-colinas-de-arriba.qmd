@@ -62,6 +62,4 @@ categories:
 :::
 
 
-## Looking back
-
-\[What do you remember most about your first day?\]
+[← Previous Day](2026-07-18-la-espina-tineo.qmd) | [Next Day →](2026-07-20-colinas-de-arriba-berducedo.qmd)

@@ -74,6 +74,4 @@ categories:
 :::
 
 
-## Looking back
-
-\[What do you remember most about your first day?\]
+[← Previous Day](2026-07-04-san-sebastian-rest-day.qmd) | [Next Day →](2026-07-06-zarautz-deba.qmd)
