@@ -6,11 +6,6 @@ categories:
   - Camino del Norte
 ---
 
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
-
-
 ## The route
 
 **Duesos → Villaviciosa**
@@ -19,20 +14,13 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 26 km (15 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
-
-## Along the way
-
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
-
-\[Your opening paragraph goes here.\]
-
-![A photo from the first morning of the Camino. 
 
 ::: {layout-ncol="4"}
+
 ![leavin town!](../images/day-12/IMG_1245.jpeg)
+
 ![sorry to wake up the kitties](../images/day-12/IMG_1246.jpeg)
+
 ![looking back on the hills i walked yesterday](../images/day-12/IMG_1248.jpeg)
 
 ![see, i'm way better at self timer jump shots by now](../images/day-12/IMG_1293.jpg)

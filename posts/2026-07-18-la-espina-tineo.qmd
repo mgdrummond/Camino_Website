@@ -6,9 +6,9 @@ categories:
   - Camino Primitivo
 ---
 
-## The journey begins
+## A very bad day
 
-\[What were you feeling that morning? What was it like finally setting off?\]
+\ got horribly ill and kept walking anyway \
 
 
 ## The route
@@ -82,15 +82,27 @@ categories:
 
 :::
 
+\ in my crazed state i knew it'd be absolutely awful to spend the night in an albergue so i booked my only hotel of the trip. and well what do you know but the only one with availability so last minute is a fancy hotel. here i come!
 
-::: {layout-ncol="3"}
+::: {layout-ncol="2"}
 
 ![turns out tineo is a huge maze of little hilly roads -- i ended up getting lost on my way in and out](../images/day-16/IMG_1587.jpeg)
 
 ![in the elevator, praying i could last a few more seconds to the bathroom](../images/day-16/IMG_1589.jpeg)
 
-![the gear](../images/day-16/IMG_1598.jpeg)
+:::
+
+\ we're talking private bathroom, white fluffy towels, big ol bathtub, the whole shabang. anything would've been an upgrade from where I'd been staying but this felt like luxury
+
+::: {layout-ncol="2"}
+
+![a three hour boiling hot bath later... i was human again and off in search of food ](../images/day-16/IMG_1592.jpeg)
+
+
+![immediately ran into mr liam (seen aerating the local cider) who introduced me to his friends that i'd remeet several days later and spend the rest of my trip with](../images/day-16/Screenshot2026-12-13at10.14.59PM.jpeg)
 
 :::
+
+
 
 [← Previous Day](2026-07-17-cornellana-la-espina.qmd) | [Next Day →](2026-07-19-tineo-colinas-de-arriba.qmd)

@@ -6,11 +6,6 @@ categories:
   - Camino Primitivo
 ---
 
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
-
-
 ## The route
 
 **Tineo → Colinas De Arriba**
@@ -19,47 +14,85 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 25 km (16 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
-
-## Along the way
-
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
-
-\[Your opening paragraph goes here.\]
-
-![A photo from the first morning of the Camino. 
 
 ::: {layout-ncol="3"}
-![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
-![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
 
-![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
+![she is reborn!!!](../images/day-17/IMG_1601.jpeg)
+
+![the gear](../images/day-17/IMG_1598.jpeg)
+
 :::
 
-## Along the way
 
-\[Your story continues here.\]
+::: {layout-ncol="3"}
 
+![the day had a renewed brightness](../images/day-17/IMG_1611.jpeg)
 
+![now that's the look of a girl renewed](../images/day-17/IMG_1642.jpg)
 
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
+![gorg](../images/day-17/IMG_1652.jpeg)
 
-## Arriving in San Sebastián
+:::
 
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
+::: {layout-ncol="3"}
 
+![these cows were ringadingin their bells and it was so peaceful](../images/day-17/IMG_1653.jpeg)
+
+![lots of pretty farmland](../images/day-17/IMG_1657.jpeg)
+
+![all good pilgrims stop for roadside berries](../images/day-17/IMG_1658.jpeg)
+
+:::
+
+::: {layout-ncol="3"}
+
+![](../images/day-17/IMG_1661.jpeg)
+
+![](../images/day-17/IMG_1662.jpeg)
+
+![wow](../images/day-17/IMG_1672.jpeg)
+
+:::
+
+::: {layout-ncol="3"}
+
+![ofc i had to take the 1 mile detour to see an abandoned church (only seen hundreds so far)](../images/day-17/IMG_1663.jpeg)
+
+![but so cool!!](../images/day-17/IMG_1666.jpeg)
+
+![and spooky!](../images/day-17/IMG_1668.jpeg)
+
+:::
 
 ::: {layout-ncol="2"}
-![water break](../images/day-01/IMG_0037.jpeg)
-![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
+
+![haybales galore](../images/day-17/IMG_1676.jpeg)
+
+![walked with my two italian ladies](../images/day-17/IMG_1685.jpeg)
+
+:::
+
+::: {layout-ncol="4"}
+
+![](../images/day-17/IMG_1671.jpeg)
+
+![](../images/day-17/IMG_1677.jpeg)
+
+![](../images/day-17/IMG_1679.jpeg)
+
+![mrs yogi](../images/day-17/IMG_1682.jpeg)
+
 :::
 
 ::: {layout-ncol="2"}
-![most gorgeous sunset ever after a much needed shower](../images/day-01/IMG_0091.jpeg)
-![put on a looking alive face but wow i was tired](../images/day-01/IMG_0099.jpeg)
+
+![hugemongous meal](../images/day-17/IMG_1688.jpeg)
+
+![and dessert!](../images/day-17/IMG_1689.jpeg)
+
 :::
+
+\ somehow i didnt get any pictures of it but this was the night of the world cup and spain won! we were in a town of 6 people but found a tv and everyone in the albergue gathered to watch (sorry argentines in the room) \
 
 
 [← Previous Day](2026-07-18-la-espina-tineo.qmd) | [Next Day →](2026-07-20-colinas-de-arriba-berducedo.qmd)

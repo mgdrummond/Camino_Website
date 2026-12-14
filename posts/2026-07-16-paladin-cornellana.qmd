@@ -37,13 +37,21 @@ categories:
 
 :::
 
-::: {layout-ncol="3"}
+\ learned how kiwis grow (weirdly)
+
+::: {layout-ncol="2"}
 
 ![there were rows and rows of these](../images/day-14/IMG_1470.jpeg)
 
 ![had no idea they grew like this](../images/day-14/IMG_1471.jpeg)
 
+:::
+
+::: {layout-ncol="2"}
+
 ![pretty bridges ](../images/day-14/IMG_1472.jpeg)
+
+![oh hello](../images/day-14/IMG_1465.jpeg)
 
 :::
 

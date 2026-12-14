@@ -6,9 +6,7 @@ categories:
   - Camino del Norte
 ---
 
-## The journey begins
 
-\[What were you feeling that morning? What was it like finally setting off?\]
 
 
 ## The route
@@ -19,16 +17,6 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 29 km (18 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
-
-## Along the way
-
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
-
-\[Your opening paragraph goes here.\]
-
-![A photo from the first morning of the Camino. 
 
 ::: {layout-ncol="3"}
 
@@ -45,23 +33,14 @@ categories:
 
 ![big churches and small](../images/day-11/IMG_1116.jpeg)
 
-![big churches and small](../images/day-11/IMG_1121.jpeg)
+![and small](../images/day-11/IMG_1121.jpeg)
 
-![big churches and small](../images/day-11/IMG_1118.jpeg)
+![there's usually a sello in little churches you go by](../images/day-11/IMG_1118.jpeg)
 
-![big churches and small](../images/day-11/IMG_1119.jpeg)
-
-:::
-
-
-:::{layout-ncol=2}
-
-![hop hop hop](../images/day-11/d4a07827-16f4-47d0-bb35-67fae2a03d5f.jpg)
-
-![emerging from the woods](../images/day-11/87bb93cc-6c6a-442e-9df9-b5190921dd86.jpg)
-
+![gang regrouping](../images/day-11/IMG_1119.jpeg)
 
 :::
+
 
 
 :::{layout-ncol=4}
@@ -76,53 +55,69 @@ categories:
 
 :::
 
+:::{layout-ncol=2}
+
+![hop hop hop](../images/day-11/d4a07827-16f4-47d0-bb35-67fae2a03d5f.jpg)
+
+![emerging from the woods](../images/day-11/87bb93cc-6c6a-442e-9df9-b5190921dd86.jpg)
+
+:::
 
 ## Along the way
 
 \ once we escaped cuerres and got back to the coast, this section was just stunningly beautiful
 
 
-::: {layout-ncol="3"}
+::: {layout-ncol="2"}
 
 ![water break](../images/day-11/IMG_1130.jpeg)
 
-![magical fairy path but also the exact location i almost broke down](../images/day-11/IMG_1135.jpeg)
-
-![magical fairy path but also the exact location i almost broke down](../images/day-11/IMG_1141.jpeg)
+![cute doggie too](../images/day-11/IMG_1135.jpeg)
 
 :::
 
-::: {layout-ncol="3"}
+::: {layout-ncol="2"}
+
+![](../images/day-11/IMG_1141.jpeg)
 
 ![i was drooling](../images/day-11/IMG_1143.jpeg)
 
-![___ was running toward wifi bc he had a business call and i was trying to keep up but also soak up every vista](../images/day-11/IMG_1145.jpeg)
+:::
+
+::: {layout-ncol="2"}
+
+![Jonas was running toward wifi bc he had a business call and i was trying to keep up but also soak up every vista](../images/day-11/IMG_1145.jpeg)
 
 ![more more more](../images/day-11/IMG_1149.jpeg)
 
 :::
 
 
-::: {layout-ncol="3"}
+::: {layout-ncol="4"}
 
 ![with the picos de europa in the background](../images/day-11/IMG_1152.jpeg)
-
-![](../images/day-11/IMG_1156.jpeg)
 
 ![Jonas finding another "shortcut" (crazy bushwacking)](../images/day-11/IMG_1158.jpeg)
 
 ![me stuck in the weeds, not so sure about his shortcuts](../images/day-11/IMG_1161.jpeg)
 
+![](../images/day-11/IMG_1156.jpeg)
+
 :::
 
+::: {layout-ncol="2"}
 
-::: {layout-ncol="5"}
+![gorgeous](../images/day-11/IMG_1175.jpeg)
+
+![stunningly gorgeous](../images/day-11/IMG_1208.jpeg)
+
+:::
+
+::: {layout-ncol="4"}
 
 ![gorgeous](../images/day-11/IMG_1171.jpeg)
 
 ![gorgeous](../images/day-11/IMG_1172.jpeg)
-
-![gorgeous](../images/day-11/IMG_1175.jpeg)
 
 ![horz](../images/day-11/IMG_1178.jpeg)
 
@@ -141,15 +136,13 @@ categories:
 :::
 
 
-::: {layout-ncol="4"}
+::: {layout-ncol="3"}
 
 ![some arrows ](../images/day-11/IMG_1207.jpeg)
 
-![and views](../images/day-11/IMG_1208.jpeg)
+![and views](../images/day-11/IMG_1217.jpeg)
 
 ![and more arrows and views](../images/day-11/IMG_1211.jpeg)
-
-![soooo stunning](../images/day-11/IMG_1217.jpeg)
 
 :::
 

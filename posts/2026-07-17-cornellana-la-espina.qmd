@@ -56,11 +56,15 @@ categories:
 
 
 
-::: {layout-ncol="5"}
+::: {layout-ncol="2"}
 
 ![pretty](../images/day-15/IMG_1504.jpeg)
 
 ![yummy](../images/day-15/IMG_1509.jpeg)
+
+:::
+
+::: {layout-ncol=3}
 
 ![a little bridge i sat on for a while just listening to the water](../images/day-15/IMG_1523.jpeg)
 

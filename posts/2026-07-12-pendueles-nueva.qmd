@@ -27,13 +27,12 @@ categories:
 ![A photo from the first morning of the Camino. 
 
 ::: {layout-ncol="2"}
+
 ![beautiful walk through fields at the start of the day](../images/day-10/IMG_1040.jpeg)
+
 ![with lots of cute cows to keep us company (and the Picos de Europa in the back!)](../images/day-10/IMG_1046.jpeg)
+
 :::
-
-## Along the way
-
-\[Your story continues here.\]
 
 
 
@@ -50,8 +49,10 @@ categories:
 
 :::
 
-::: {layout-ncol="2"}
+::: {layout-ncol="3"}
+
 ![](../images/day-10/IMG_1065.jpeg)
+
 ![stopped at a chocolateria of course](../images/day-10/IMG_1066.jpeg)
 
 ![and getting fresh OJ any chance i get](../images/day-10/IMG_1068.jpeg)
@@ -73,7 +74,7 @@ categories:
 ![and getting fresh OJ any chance i get](../images/day-10/IMG_1085.jpeg)
 :::
 
-::: {layout-ncol="2"}
+::: {layout-ncol="3"}
 
 ![we stayed in a wagon](../images/day-10/IMG_1098.jpeg)
 

@@ -6,9 +6,7 @@ categories:
   - Camino del Norte
 ---
 
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
+## So it begins
 
 On July 1st I flew from Denver to Frankfurt, and from there to Bilbao, a mid sized city in North East Spain. I felt like such a tourist (makes sense) getting off the bus with my giant backpack and no idea where to go. I walked all over town, by the famous guggenheim museum and accidentally walked right into an aperol spritz at a little outdoor cafe with live music. The sun set after 10 pm which was highly confusing.
 
@@ -76,7 +74,6 @@ That day, I picked up my credential – a sort of passport for pilgrims – that
 
 ## Along the way
 
-\[Your story continues here.\]
 
 #a weird little dog i saw, movin at the pace id hope to walk at {{< video ../images/day-01/IMG_9875.MOV>}}
 
