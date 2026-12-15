@@ -1,0 +1,30 @@
+---
+title: "The Camino on 35mm Film"
+page-layout: full
+lightbox: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+A collection of moments from my Camino, captured on film.
+
+```{r}
+#| results: asis
+
+film_photos <- sort(list.files(
+  "images/film",
+  pattern = "\\.(jpg|jpeg|png)$",
+  full.names = TRUE,
+  ignore.case = TRUE
+))
+
+cat("::: {.film-gallery}\n\n")
+
+for (photo in film_photos) {
+  cat(paste0("![](<", photo, ">){loading=\"lazy\"}\n\n"))
+}
+
+cat(":::\n")
+```

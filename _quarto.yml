@@ -15,11 +15,11 @@ website:
       - href: index.qmd
         text: Home
       - href: map.qmd
-        text: The Route
+        text: Map of the Route
       - href: posts.qmd
-        text: Journal
+        text: Journal Entries
       - href: gallery.qmd
-        text: Photos
+        text: Film Photos
       - href: about.qmd
         text: About
 
