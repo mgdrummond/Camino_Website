@@ -1,5 +1,5 @@
 ---
-title: "The Camino on 35mm Film"
+title: "The Camino on Film"
 page-layout: full
 lightbox: true
 execute:
@@ -8,7 +8,7 @@ execute:
   message: false
 ---
 
-A collection of moments from my Camino, captured on film.
+A collection of moments from my Camino, captured on 35mm film.
 
 ```{r}
 #| results: asis
@@ -20,11 +20,13 @@ film_photos <- sort(list.files(
   ignore.case = TRUE
 ))
 
-cat("::: {.film-gallery}\n\n")
+cat("\n\n::: {.film-gallery}\n\n")
 
 for (photo in film_photos) {
+  cat("::: {.film-item}\n\n")
   cat(paste0("![](<", photo, ">){loading=\"lazy\"}\n\n"))
+  cat(":::\n\n")
 }
 
-cat(":::\n")
+cat(":::\n\n")
 ```

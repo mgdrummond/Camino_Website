@@ -1,7 +1,8 @@
 ---
 title: "Day 1: Irun to San Sebastián"
 date: 2026-07-03
-description: "The first day of the Camino del Norte, beginning in Irun and following the Basque coast toward San Sebastián."
+image: "../images/day-01/IMG_0064.jpeg"
+description: "The very first day of the Camino del Norte!"
 categories:
   - Camino del Norte
 ---

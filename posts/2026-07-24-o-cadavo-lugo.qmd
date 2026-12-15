@@ -1,7 +1,8 @@
 ---
 title: "Day 22: O Cadavo to Lugo"
 date: 2026-07-24
-description: "___"
+image: "../images/day-22/IMG_2224.jpeg"
+description: "100km to go!"
 categories:
   - Camino Primitivo
 ---

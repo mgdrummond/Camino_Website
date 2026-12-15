@@ -1,1 +1,48 @@
 /* css styles */
+
+
+/* Film photography masonry gallery */
+
+.film-gallery {
+  column-count: 3;
+  column-gap: 16px;
+  width: 100%;
+  margin-top: 25px;
+}
+
+.film-item {
+  display: inline-block;
+  width: 100%;
+  break-inside: avoid;
+  margin-bottom: 16px;
+}
+
+.film-item p,
+.film-item figure,
+.film-item .quarto-figure {
+  margin: 0;
+  padding: 0;
+}
+
+.film-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+}
+
+/* Tablets */
+
+@media (max-width: 900px) {
+  .film-gallery {
+    column-count: 2;
+  }
+}
+
+/* Phones */
+
+@media (max-width: 500px) {
+  .film-gallery {
+    column-count: 1;
+  }
+}

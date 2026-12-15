@@ -1,6 +1,7 @@
 ---
 title: "Day 25: Melide to Ribadiso"
 date: 2026-07-27
+image: "../images/day-25/IMG_2300.jpeg"
 description: "___"
 categories:
   - Camino Primitivo
@@ -39,7 +40,7 @@ categories:
 
 ::: {layout-ncol="5"}
 
-![ft my little yellow bag that comes out with me at night ](../images/day-25/IMG_2304.jpeg)
+![ft my little yellow bag that comes out with me at night outside my window ](../images/day-25/IMG_2304.jpeg)
 
 ![gorgeous old buildings](../images/day-25/IMG_2298.jpeg)
 

@@ -1,15 +1,11 @@
 ---
 title: "Day 26: Ribadiso to Santa Irene"
 date: 2026-07-28
+image: "../images/day-26/IMG_2324.jpeg"
 description: "___"
 categories:
   - Camino Primitivo
 ---
-
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
-
 
 ## The route
 

@@ -1,6 +1,7 @@
 ---
 title: "Day 3: San Sebastian to Zarautz"
 date: 2026-07-05
+image: "../images/day-03/IMG_0467.jpeg"
 description: "Back on the trail, more prepared this time"
 categories:
   - Camino del Norte
@@ -44,9 +45,6 @@ categories:
 
 \[Your story continues here.\]
 
-
-
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-03/IMG_0033.jpeg)
 
 ## Arriving in San Sebastián
 

@@ -1,6 +1,7 @@
 ---
 title: "Day 16: La Espina to Tineo"
 date: 2026-07-18
+image: "../images/day-16/IMG_1578.jpeg"
 description: "the day shit hit the fan"
 categories:
   - Camino Primitivo

@@ -1,6 +1,7 @@
 ---
 title: "Day 21: A Fonsagrada to O Cadavo"
 date: 2026-07-23
+image: "../images/day-21/IMG_2073.jpeg"
 description: "___"
 categories:
   - Camino Primitivo

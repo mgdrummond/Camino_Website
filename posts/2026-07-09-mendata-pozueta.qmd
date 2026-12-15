@@ -1,6 +1,7 @@
 ---
 title: "Day 7: Mendata to Pozueta"
 date: 2026-07-09
+image: "../images/day-07/eb6f48d9-8227-4bab-a6b2-e3caa527e4db.jpg"
 description: "___"
 categories:
   - Camino del Norte

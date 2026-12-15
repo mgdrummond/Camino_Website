@@ -1,15 +1,15 @@
-
 ---
-title: "The Journal"
-
+title: "Journal Entries"
+page-layout: full
 listing:
   contents: posts
-  sort: "date"
-  type: default
-  fields: [date, title, description]
-  sort-ui: false
+  type: grid
+  sort: "date asc"
+  grid-columns: 3
+  image-height: "220px"
+  fields: [image, title, date, description]
   filter-ui: false
-
+  sort-ui: false
 ---
 
 A day-by-day account of my Camino del Norte and Camino Primitivo — the places, people, landscapes, and little moments along the way.

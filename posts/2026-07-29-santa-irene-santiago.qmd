@@ -1,7 +1,8 @@
 ---
 title: "Day 27: Santa Irene to Santiago de Compostela"
 date: 2026-07-29
-description: "___"
+image: "../images/day-27/IMG_0601.jpg"
+description: "the big day!"
 categories:
   - Camino Primitivo
 ---

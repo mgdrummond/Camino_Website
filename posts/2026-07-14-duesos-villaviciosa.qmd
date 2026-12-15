@@ -1,7 +1,8 @@
 ---
 title: "Day 12: Duesos to Villaviciosa"
 date: 2026-07-14
-description: "___"
+image: "../images/day-12/IMG_1345.jpeg"
+description: "last day with the sea"
 categories:
   - Camino del Norte
 ---

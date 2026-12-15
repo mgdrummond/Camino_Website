@@ -1,15 +1,11 @@
 ---
 title: "Day 24: San Ramao to Melide"
 date: 2026-07-26
-description: "___"
+image: "../images/day-24/IMG_2254.jpeg"
+description: "first experience with universal healthcare"
 categories:
   - Camino Primitivo
 ---
-
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
-
 
 ## The route
 
@@ -29,7 +25,7 @@ categories:
 
 ![](../images/day-24/IMG_2254.jpeg)
 
-![](../images/day-24/IMG_2259.jpg)
+![](../images/day-24/IMG_2259.jpeg)
 
 :::
 
@@ -49,7 +45,7 @@ categories:
 
 ![so i took a trip to the local hospital](../images/day-24/IMG_2265.jpeg)
 
-![yay google translate, boo acute gastroenteritus!](../images/day-24/IMG_2262.jpeg)
+![yay google translate, boo acute gastroenteritus!](../images/day-24/IMG_2262.png)
 
 :::
 

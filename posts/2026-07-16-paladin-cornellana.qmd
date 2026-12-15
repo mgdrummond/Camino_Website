@@ -1,6 +1,7 @@
 ---
 title: "Day 14: Paladin to Cornellana"
 date: 2026-07-16
+image: "../images/day-14/IMG_1487.jpeg"
 description: "___"
 categories:
   - Camino Primitivo
@@ -65,7 +66,9 @@ categories:
 
 :::
 
-::: {layout-ncol="2"}
+::: {layout-ncol="3"}
+
+![](../images/day-14/IMG_1487.jpeg)
 
 ![the albergue keeper was an old old man who couldn't really talk or hear and yet he got all the pilgrims in all their languages situated and settled. he had lots of cats. ](../images/day-14/IMG_1479.jpeg)
 

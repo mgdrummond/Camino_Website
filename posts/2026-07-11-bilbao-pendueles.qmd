@@ -1,6 +1,7 @@
 ---
 title: "Day 9: La Franca to Pendueles"
 date: 2026-07-11
+image: "../images/day-09/IMG_1008.jpeg"
 description: "a crazy spanish car ride and my shortest walk of the trip"
 categories:
   - Camino del Norte

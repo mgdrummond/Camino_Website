@@ -1,7 +1,8 @@
 ---
 title: "Day 20: Castro to A Fonsagrada"
 date: 2026-07-22
-description: "___"
+image: "../images/day-20/IMG_2024.jpeg"
+description: "out of asturias and into galicia"
 categories:
   - Camino Primitivo
 ---

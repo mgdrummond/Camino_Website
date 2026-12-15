@@ -1,7 +1,8 @@
 ---
 title: "Day 19: Berducedo to Castro"
 date: 2026-07-21
-description: "___"
+image: "../images/day-19/IMG_1956.jpeg"
+description: "a classic down down down and up up up"
 categories:
   - Camino Primitivo
 ---

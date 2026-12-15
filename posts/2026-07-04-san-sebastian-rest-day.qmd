@@ -1,6 +1,7 @@
 ---
 title: "Day 2: San Sebastián"
 date: 2026-07-04
+image: "../images/day-02/IMG_0152.jpeg"
 description: "My only rest day of the trip!"
 categories:
   - Camino del Norte

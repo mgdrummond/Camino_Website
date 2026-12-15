@@ -9,8 +9,8 @@ website:
   title: "The Camino"
   description: "A journey along the Camino de Santiago"
   navbar:
-    background: "#F5F0E6"
-    foreground: "#493F35"
+    background: "#526B52"
+    foreground: "#F4F5F1"
     left:
       - href: index.qmd
         text: Home
