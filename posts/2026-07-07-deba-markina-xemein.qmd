@@ -2,15 +2,10 @@
 title: "Day 5: Deba to Markina-Xemein"
 date: 2026-07-7
 image: "../images/day-05/IMG_0631.jpeg"
-description: "___"
+description: "getting the hang of things"
 categories:
   - Camino del Norte
 ---
-
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
-
 
 ## The route
 
@@ -20,14 +15,6 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 27 km (17 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
-
-## Along the way
-
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
-
-\[Your opening paragraph goes here.\]
 
 ::: {layout-ncol=2}
 

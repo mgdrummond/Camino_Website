@@ -2,12 +2,10 @@
 title: "Day 21: A Fonsagrada to O Cadavo"
 date: 2026-07-23
 image: "../images/day-21/IMG_2073.jpeg"
-description: "___"
+description: "fog city"
 categories:
   - Camino Primitivo
 ---
-
-## The journey begins
 
 \ a fonsagrada to o cadavo -- who came up with these names?? \
 

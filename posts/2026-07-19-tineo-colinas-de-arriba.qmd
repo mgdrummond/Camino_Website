@@ -2,7 +2,7 @@
 title: "Day 17: Tineo to Colinas De Arriba"
 date: 2026-07-19
 image: "../images/day-17/IMG_1671.jpeg"
-description: "___"
+description: "back at it + the world cup!"
 categories:
   - Camino Primitivo
 ---

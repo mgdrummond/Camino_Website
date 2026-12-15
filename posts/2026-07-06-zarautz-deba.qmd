@@ -2,14 +2,10 @@
 title: "Day 4: Zarautz to Deba"
 date: 2026-07-06
 image: "../images/day-04/IMG_0579.jpeg"
-description: "___"
+description: "hoofin it"
 categories:
   - Camino del Norte
 ---
-
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
 
 ## The route
 

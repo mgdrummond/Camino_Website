@@ -2,14 +2,10 @@
 title: "Day 6: Markina-Xemein to Mendata"
 date: 2026-07-08
 image: "../images/day-06/IMG_0695.jpeg"
-description: "___"
+description: "making la familia del norte"
 categories:
   - Camino del Norte
 ---
-
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
 
 ## The route
 
@@ -18,16 +14,6 @@ categories:
 - **Date:** July 8, 2026
 - **Route:** Camino del Norte
 - **Distance:** 22 km (14 miles)
-
-\[Describe the day's walk, scenery, terrain, and weather.\]
-
-## Along the way
-
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\] \## The journey begins
-
-\[Your opening paragraph goes here.\]
-
-\![A photo from the first morning of the Camino.
 
 ::: {layout-ncol="3"}
 ![lots of farmland today](../images/day-06/IMG_0695.jpeg)
@@ -68,7 +54,7 @@ categories:
 
 ::: {layout-ncol="2"}
 
-![group dinner with about 5 different languages going. i sat next to __ who worked at a spanish TV news channel](../images/day-06/IMG_0734.jpeg)
+![group dinner with about 5 different languages going. i sat next to a guy who worked at a spanish TV news channel](../images/day-06/IMG_0734.jpeg)
 
 ![my bunk room](../images/day-06/IMG_0739.jpeg)
 
@@ -78,7 +64,7 @@ categories:
 
 ![view from the patio](../images/day-06/IMG_0742.jpeg)
 
-![lots of guitar and games and talk of tree planting out here (wouldn't ya know that __ and __ can plant 2-4 thousand trees a day)](../images/day-06/IMG_0740.jpeg)
+![lots of guitar and games and talk of tree planting out here (wouldn't ya know that Jordan and Steven can plant 2-4 thousand trees a day)](../images/day-06/IMG_0740.jpeg)
 
 :::
 

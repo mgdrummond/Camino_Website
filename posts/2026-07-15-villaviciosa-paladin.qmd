@@ -2,7 +2,7 @@
 title: "Day 13: Villaviciosa to Paladin"
 date: 2026-07-15
 image: "../images/day-13/IMG_1435.jpeg"
-description: "Starting the Camino Primitivo"
+description: "starting the Camino Primitivo"
 categories:
   - Camino Primitivo
 ---

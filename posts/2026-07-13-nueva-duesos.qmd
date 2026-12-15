@@ -2,12 +2,10 @@
 title: "Day 11: Nueva to Duesos"
 date: 2026-07-13
 image: "../images/day-11/d4a07827-16f4-47d0-bb35-67fae2a03d5f.jpg"
-description: "One of my hardest days -- hills like a roller coaster"
+description: "one of my hardest days -- hills like a mofo"
 categories:
   - Camino del Norte
 ---
-
-
 
 
 ## The route
