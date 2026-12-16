@@ -8,6 +8,7 @@ resources:
 website:
   title: "The Camino"
   description: "A journey along the Camino de Santiago"
+  site-url: "https://mgdrummond.github.io/Camino_Website/"
   navbar:
     background: "#526B52"
     foreground: "#F4F5F1"

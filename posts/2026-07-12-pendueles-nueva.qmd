@@ -29,7 +29,7 @@ categories:
 
 ::: {layout-ncol="2"}
 
-![beautiful walk through fields at the start of the day](../images/day-10/IMG_1040.jpeg)
+![beautiful walk through fields at the start of the day](../images/day-10/IMG_1039.jpeg)
 
 ![with lots of cute cows to keep us company (and the Picos de Europa in the back!)](../images/day-10/IMG_1046.jpeg)
 
@@ -38,10 +38,6 @@ categories:
 
 
 ![then it turned into a gorgeous seaside cliff walk](../images/day-10/IMG_1060.jpeg)
-
-## Arriving in San Sebastián
-
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
 
 ::: {layout-ncol="2"}
 ![water break](../images/day-10/IMG_1061.jpeg)
@@ -60,20 +56,28 @@ categories:
 
 :::
 
-::: {layout-ncol="2"}
-
-![WALKED THROUGH THE TOWN OF POO](../images/day-10/670360836_18170136643410231_8362245387296464486_n.jpg)
-
-![PLAYA DE POO](../images/day-10/658759148_18139152370516137_3208000941444234594_n.jpg)
-
-:::
+THEN WE WALKED THROUGH THE TOWN OF POO
 
 ::: {layout-ncol="2"}
 
-![and getting fresh OJ any chance i get](../images/day-10/IMG_1083.jpeg)
+![SEE!?](../images/day-10/670360836_18170136643410231_8362245387296464486_n.jpg)
 
-![and getting fresh OJ any chance i get](../images/day-10/IMG_1085.jpeg)
+![PLAYA DE POO (didn't get to go :( ))](../images/day-10/658759148_18139152370516137_3208000941444234594_n.jpg)
+
 :::
+
+::: {layout-ncol="4"}
+
+![church on the water](../images/day-10/IMG_1077.jpeg)
+
+![](../images/day-10/IMG_1083.jpeg)
+
+![](../images/day-10/IMG_1085.jpeg)
+
+![it started raining so the pack covers went on](../images/day-10/IMG_1096.jpeg)
+
+:::
+
 
 ::: {layout-ncol="3"}
 

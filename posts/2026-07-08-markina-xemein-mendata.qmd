@@ -52,7 +52,9 @@ categories:
 
 ![ella's drawings from our night on the patio](../images/day-06/IMG_0733.jpeg)
 
-::: {layout-ncol="2"}
+::: {layout-ncol="3"}
+
+![fuel](../images/day-06/IMG_0736.jpeg)
 
 ![group dinner with about 5 different languages going. i sat next to a guy who worked at a spanish TV news channel](../images/day-06/IMG_0734.jpeg)
 

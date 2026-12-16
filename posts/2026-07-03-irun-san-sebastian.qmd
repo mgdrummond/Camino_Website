@@ -2,14 +2,12 @@
 title: "Day 1: Irun to San Sebastián"
 date: 2026-07-03
 image: "../images/day-01/IMG_0064.jpeg"
-description: "The very first day of the Camino del Norte!"
+description: "the very first day and how it kicked my ass"
 categories:
   - Camino del Norte
 ---
 
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
+## So it begins
 
 I woke up in my teeny old hotel room, packed up my 50L Deuter and set off for the first time of many! And of course it was raining.
 
@@ -25,46 +23,80 @@ Being the overachiever that I am, I decided to walk a mile backwards and cross i
 - **Route:** Camino del Norte
 - **Distance:** 42 km (26 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
-
-## Along the way
-
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
-
-\[Your opening paragraph goes here.\]
-
-![A photo from the first morning of the Camino. 
 
 ::: {layout-ncol="3"}
 
-![Standing on the bridge between France & Spain with the first of thousands of yellow arrows I would pass for the next month. Notice the blinding white of the shoes (spoiler: they don't end that color)](../images/day-01/IMG_9949.jpeg)
+![standing (technically) in France looking at Spain] (../images/day-01/IMG_9946.jpeg)
 
-![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
+![the first of thousands of yellow arrows i'd follow in the next month. why i chose white tennies for this trek is a mystery](../images/day-01/IMG_9949.jpeg)
 
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
+![it was a drizzly day that quickly turned into a downpour -- off to a great start](../images/day-01/IMG_9953.jpeg)
 
 :::
 
 ::: {layout-ncol="2"}
 
-![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
+![i walked through familiar streets of irun, then out of town and onto farm paths ](../images/day-01/IMG_9964.jpeg)
 
-![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
+![my first big hill, looking down on the coast close to irun ](../images/day-01/IMG_9972.jpeg)
 
 :::
 
-## Arriving in San Sebastián
+::: {layout-ncol="3"}
 
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
-I almost literally crawled into San Sebastian. The day was much much harder and longer than I anticipated. Turns out they were not joking about the Basque mountains!!!!
+![Yellow arrow on Mount Jaizkibel](../images/day-01/IMG_9974.jpeg)
+
+![lily boat!](../images/day-01/IMG_9978.jpeg)
+
+![my first public fountain camelbak refill](../images/day-01/IMG_0009.jpeg)
+
+:::
+
+::: {layout-ncol="2"}
+
+
+![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
+
+![just a quick hop](../images/day-01/IMG_0010.jpeg)
+
+
+:::
+
+::: {layout-ncol="3"}
+
+![the first of many self-timer pics outside pasaia](../images/day-01/IMG_9999.jpg)
+
+![on the other side!](../images/day-01/IMG_0016.jpeg)
+
+![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
+
+
+:::
+
+::: {layout-ncol="3"}
+
+
+![stairs stairs stairs](../images/day-01/IMG_0022.jpeg)
+
+![wild hydrangeas!](../images/day-01/IMG_0053.jpeg)
+
+![the old way](../images/day-01/IMG_0054.jpeg)
+
+:::
+
+
 
 ::: {layout-ncol="2"}
 
 ![water break](../images/day-01/IMG_0037.jpeg)
 
 ![magical fairy path but also the exact location i almost broke down](../images/day-01/IMG_0064.jpeg)
+
 :::
+
+## Arriving in San Sebastián
+
+I almost literally crawled into San Sebastian. The day was much much harder and longer than I anticipated. Turns out they were not joking about the Basque mountains!!!!
 
 ::: {layout-ncol="2"}
 
@@ -74,14 +106,11 @@ I almost literally crawled into San Sebastian. The day was much much harder and 
 
 :::
 
-
 ## Looking back
 
-\[What do you remember most about your first day?\]
+When you’re absolutely dead at mile 15, do NOT listen to mans who says hey this longer path is a bit further and harder but so worth it. it is not worth it. you are already died. do not take the long way.
 
-When you’re absolutely dead at mile 15, do NOT listen to mans who says hey this way is a bit longer and harder but so worth it. it is not worth it. you are already died. do not take the long way.
-
-I could barely crawl into my hostel bunk bed, but I slept like the dead and also woke up like the dead. This was the only time in my trip that I briefly considered quiting. The day was much longer and harder than I anticipated, my hips were raw from the backpack, and I'd had a bad run in with a creep (he's in jail now)
+I could barely crawl into my hostel bunk bed, but I slept like the dead and also woke up like the dead. This was the only time in my trip that I briefly considered quitting. The day was much longer and harder than I anticipated, it poured rain much of the day, my hips were raw from the backpack, and I'd had a bad run in with a creep (he's in jail now). But it all gets better from here!
 
 [← Previous Day](2026-07-02-arrival.qmd) | [Next Day →](2026-07-04-san-sebastian-rest-day.qmd)
 

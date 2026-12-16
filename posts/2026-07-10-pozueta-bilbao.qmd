@@ -26,14 +26,19 @@ categories:
 
 :::
 
+right about here they got comfortable enough to start making fun of my impeccable camino fashion
+
 ::: {layout-ncol="2"}
 
-![they got comfortable enough to start making fun of my impeccable camino fashion ](../images/day-08/IMG_1237.jpg)
+![](../images/day-08/IMG_1237.jpg)
 
-![but im owning it by now ](../images/day-08/IMG_1238.jpg)
+![but im owning it by now (no blisters! yet.) ](../images/day-08/IMG_1238.jpg)
 :::
 
-::: {layout-ncol="2"}
+::: {layout-ncol="3"}
+
+![](../images/day-08/IMG_0836.jpeg)
+
 
 ![civilization! a vending machine just for pilgrims at the top of a big ol hill](../images/day-08/IMG_0854.jpeg)
 
@@ -41,15 +46,15 @@ categories:
 
 :::
 
-::: {layout-ncol="3"}
+::: {layout-ncol="4"}
 
 ![the start of the long winding way down to bilbao](../images/day-08/IMG_0868.jpeg)
 
+![a meager piece of the never ending stairs  -- down down down we go](../images/day-08/94460d96-4c78-4988-aee4-a9e312c25822.jpg)
 
 ![hurrah! almost got the jump shot-- don't worry I get much more practice later](../images/day-08/IMG_0884.jpeg)
 
-
-![a meager piece of the never ending stairs  -- down down down we go](../images/day-08/94460d96-4c78-4988-aee4-a9e312c25822.jpg)
+![me & ella](../images/day-08/57eac2ff-d37c-4e9a-9e0d-5df7a1520767.jpg)
 
 :::
 
@@ -59,7 +64,7 @@ categories:
 ![and who do i run into at the bottom? tim already with a beer!](../images/day-08/IMG_0891.jpeg)
 
 
-![celebratory tinto de veranos](../images/day-08/bd285b18-931a-4ec5-937d-c28647e47857.jpg)
+![celebratory tinto de verano](../images/day-08/bd285b18-931a-4ec5-937d-c28647e47857.jpg)
 
 ![and delicious final supper](../images/day-08/IMG_0897.jpeg)
 

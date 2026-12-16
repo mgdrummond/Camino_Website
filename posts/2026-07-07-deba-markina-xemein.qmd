@@ -15,16 +15,32 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 27 km (17 miles)
 
+::: {layout-ncol=3}
 
-::: {layout-ncol=2}
+![trying to pick out my laundry last night](../images/day-05/IMG_0597.jpeg)
 
 ![started the day with my typical breakfast -- cafe con leche and a croissant. Most days I burned my tongue trying to down the coffee as I saw pilgrims start to get ahead of me (its not a race, its not a race i tell myself)](../images/day-05/IMG_0598.jpeg)
 
+![goodmorning chickens!](../images/day-05/IMG_0609.jpeg)
+
+:::
+
+::: {layout-ncol=2}
+
+![leaving town!](../images/day-05/IMG_0599.jpeg)
 
 ![more gorgeous scenery](../images/day-05/IMG_0603.jpeg)
 
 :::
 
+::: {layout-ncol="2"}
+
+![feels a little strange walking right through peoples yards ](../images/day-05/IMG_0613.jpeg)
+
+![uh oh i've disturbed the owner](../images/day-05/IMG_0617.jpeg)
+
+
+:::
 
 
 
@@ -39,7 +55,11 @@ categories:
 :::
 
 
-::: {layout-ncol="2"}
+::: {layout-ncol="4"}
+
+![](../images/day-05/IMG_0630.jpeg)
+
+![horse wanting nose scratches](../images/day-05/IMG_0638.jpeg)
 
 ![some beautiful forest sections](../images/day-05/IMG_0604.jpeg)
 
@@ -49,9 +69,12 @@ categories:
 
 :::
 
+
+got to my cute albergue outside Markina, finally feeling like I'm meeting people. This was the first traditional albergue I stayed at, with big family meals included. Now that I know this is an option, I'll seek them out wherever I can!
+
 ::: {layout-ncol="3"}
 
-![got to my cute albergue outside Markina, finally feeling like I'm meeting people. This was the first traditional albergue I stayed at, with big family meals included. Now that I know this is an option, I'll seek them out wherever I can!](../images/day-05/IMG_0652.jpeg)
+![](../images/day-05/IMG_0652.jpeg)
 
 ![they had a loverly courtyard for pilgrims to sprawl out in and rest up ](../images/day-05/IMG_0661.jpeg)
 
@@ -59,6 +82,13 @@ categories:
 
 :::
 
+::: {layout-ncol="2"}
+
+![the albergue](../images/day-05/IMG_0670.jpeg)
+
+![bunkroom view](../images/day-05/IMG_0664.jpeg)
+
+:::
 
 ::: {layout-ncol="2"}
 

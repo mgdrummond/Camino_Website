@@ -135,15 +135,15 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="a-journey-along-the-camino-de-santiago" class="level1">
 <h1>A journey along the Camino de Santiago</h1>
-<p>A collection of places, people, photographs, and memories from my time walking the Camino.</p>
+<p>A collection of places, people, photographs, and memories from 1 month and 400 miles on the Camino. July 2026</p>
 <hr>
 <ul>
 <li><a href="./map.html">Follow the route</a></li>
-<li><a href="./posts.html">Read the daily journal</a></li>
+<li><a href="./posts.html">Flip through the daily journal</a></li>
 <li><a href="./gallery.html">Browse the photographs</a></li>
 <li><a href="./about.html">About the journey</a></li>
 </ul>
-<p><img src="images/day-01/IMG_0033.jpeg" class="img-fluid" style="width:100.0%"></p>
+<p><img src="images/day-01/IMG_0033.jpeg" class="img-fluid"></p>
 
 
 </section>
@@ -222,7 +222,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/mgdrummond\.github\.io\/Camino_Website\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

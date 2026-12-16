@@ -2,7 +2,7 @@
 title: "Day 9: La Franca to Pendueles"
 date: 2026-07-11
 image: "../images/day-09/IMG_1008.jpeg"
-description: "blabla car"
+description: "a blabla car & sleeping with 8 priests"
 categories:
   - Camino del Norte
 ---
@@ -15,18 +15,26 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 8 km (5 miles)
 
-\ today I looked at the miles between me and santiago de compostela (really super far away). I'd known I didn't have enough time to do the whole route (it takes 5 or 6 weeks) so I knew I'd have to skip some portions. Today was the day. I booked a bus then got too antsy to wait for the bus and instead found a sketchy ride with a woman who was driving to the coast. The service is called BlaBla Car (yep, and yes she did talk a lot) and three strangers met at her house and piled in her tiny car for an hour or two of driving. i was frantically trying to figure out where to have her drop me off -- talking in spanish with her while googling like a mad man and getting car sick. eventually i told her to drop me at La Franca, a tiny town close to the coast. off i got on the side of the road, picked up a sandwhich from a restaurant, and started a-walkin again.
+\ today I looked at the miles between me and santiago de compostela (really super far away). I'd known I didn't have enough time to do the whole route (it takes 5 or 6 weeks) so I knew I'd have to skip some portions. Today was the day. I booked a bus to santander but then got too antsy to wait for it and instead found a ride with a random woman who was driving to the coast. 
+
+The service is called BlaBla Car (yep, and yes she did talk a lot) and three strangers met at her house and piled in her tiny car for an hour or two of driving. i was frantically trying to figure out where to have her drop me off -- talking in spanish with her while googling like a mad man and getting car sick. eventually i told her to drop me at La Franca, a tiny town on the trail close to the coast. off i got on the side of the road, picked up a sandwich from a restaurant, and started a-walkin again.
 
 ::: {layout-ncol=3}
+
 ![a thirty minute walk (alllll uphill of course) to my BlaBla driver's apartment](../images/day-09/IMG_0905.png)
+
+![sweet view from her street though](../images/day-09/IMG_0906.jpeg)
 
 ![our weird little car ride](../images/day-09/IMG_0907.jpeg)
 
-![my fuel for the day](../images/day-09/IMG_0908.jpeg)
+
+
 
 :::
 
-::: {layout-ncol="3"}
+::: {layout-ncol="4"}
+
+![my fuel for the day](../images/day-09/IMG_0908.jpeg)
 
 ![sometimes there's hardly any signage and sometimes theres A LOT](../images/day-09/IMG_0912.jpeg)
 
@@ -36,20 +44,19 @@ categories:
 
 :::
 
-::: {layout-ncol="3"}
+::: {layout-ncol="2"}
 
 ![but then i reached a cute town that led me back to the coast](../images/day-09/IMG_0921.jpeg)
+
+![brought me to one of my favorite spots of the whole trip! a tiny little beach was at the bottom of the cove -- ate my lunch here to soak it in](../images/day-09/IMG_0933.jpeg)
+
+:::
+
+::: {layout-ncol="4"}
 
 ![looks very peaceful (and it was!) but i was being followed by a MOB of schoolkids that were on their way to a beach day ](../images/day-09/IMG_0926.jpeg)
 
 ![the cows didn't seem to mind](../images/day-09/IMG_0931.jpeg)
-
-:::
-
-
-![one of my favorite spots of the whole trip! a tiny little beach was at the bottom of the cove -- ate my lunch here to soak it in](../images/day-09/IMG_0933.jpeg)
-
-::: {layout-ncol="2"}
 
 ![me!](../images/day-09/IMG_0959.jpeg)
 
@@ -68,11 +75,13 @@ categories:
 :::
 
 ::: {layout-ncol="3"}
+
 ![my room](../images/day-09/IMG_0997.jpeg)
 
-![our meal](../images/day-09/IMG_0998.jpeg)
 
 ![I met the dutch couple across from me who had been walking from their home starting at EASTER!](../images/day-09/IMG_0999.jpeg)
+
+![plus dormir tea!](../images/day-09/IMG_1002.jpeg)
 
 :::
 

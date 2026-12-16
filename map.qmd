@@ -1,5 +1,7 @@
 ---
 title: "The Route"
+execute:
+  echo: false
 ---
 
 ```{r}
@@ -61,6 +63,7 @@ stops <- stops[order(stops$stop_order), ]
 ## The Camino del Norte and Camino Primitivo
 
 The journey follows the northern coast of Spain before turning inland onto the Camino Primitivo toward Santiago de Compostela.
+Zoom in to see my walking routes uploaded from Garmin or click on a dot to show place names and walking distance for each day.
 
 ```{r}
 

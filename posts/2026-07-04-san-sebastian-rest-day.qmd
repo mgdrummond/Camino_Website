@@ -2,16 +2,13 @@
 title: "Day 2: San Sebastián"
 date: 2026-07-04
 image: "../images/day-02/IMG_0152.jpeg"
-description: "My only rest day of the trip!"
+description: "my only rest day of the trip!"
 categories:
   - Camino del Norte
 ---
 
 As I said, I woke up like the dead. Sore all over, exhausted, a bit demoralized. I got out of bed at the last minute to request another night stay because I knew I wouldn't make the next stage. Instead, I hiked all over San Sebastián -- some rest day!
 
-my first laundry, pinxtos, the beach, climbing all over Mount Urgall
-
-someone (nice old italian biker) did tell me happy fourth of july, although a day late.
 
 ## The route
 
@@ -21,6 +18,15 @@ someone (nice old italian biker) did tell me happy fourth of july, although a da
 - **Route:** Camino del Norte
 - **Distance:** __ km (__ miles)
 
+::: {layout-ncol="3"}
+
+![first things first- laundry! of course the laundromat was at the top of a bigg hill. nice views though ](../images/day-02/IMG_0120.jpeg)
+
+![then the beach! gorgeous gorgeous beach here](../images/day-02/IMG_0136.jpeg)
+
+![then a hike above the city on mount urgall](../images/day-02/IMG_0155.jpeg)
+
+:::
 
 ::: {layout-ncol="4"}
 
@@ -42,5 +48,8 @@ someone (nice old italian biker) did tell me happy fourth of july, although a da
 ![a fellow traveler taking in the sights](../images/day-02/IMG_0149.jpeg)
 
 :::
+
+some nice old italian biker man did tell me happy fourth of july, although a day late.
+
 
 [← Previous Day](2026-07-03-irun-san-sebastian.qmd) | [Next Day →](2026-07-05-san-sebastian-zarautz.qmd)

@@ -2,7 +2,17 @@
 title: "About"
 ---
 
-About this site
+## About this project
+
+In July 2026, I spent 4 weeks walking across northern Spain along the Camino de Santiago. I started in Irún on the Camino del Norte, following the northern coastline before switching to the Camino Primitivo in Oviedo and eventually making my way to Santiago de Compostela.
+
+I created this website as a way to document the experience and have something to look back on. It's a collection of notes, photographs, and maps of the route I walked — capturing everything from the beautiful landscapes and small villages to the long grueling uphills, unexpected detours, and silly little moments along the way.
+
+The website also became a personal project to explore web development, mapping, and data visualization using R, Quarto, and GPS data collected on my Garmin watch. The film photography section offers another perspective of the journey, captured a little more slowly and intentionally.
+
+Thanks for reading.
+
+Buen Camino!
 
 ```{r}
 1 + 1

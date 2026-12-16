@@ -2,15 +2,10 @@
 title: "Day 3: San Sebastian to Zarautz"
 date: 2026-07-05
 image: "../images/day-03/IMG_0467.jpeg"
-description: "Back on the trail, more prepared this time"
+description: "back on the trail, more prepared this time"
 categories:
   - Camino del Norte
 ---
-
-## The journey begins
-
-\[What were you feeling that morning? What was it like finally setting off?\]
-
 
 ## The route
 
@@ -20,54 +15,59 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 25 km (16 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
+::: {layout-ncol="2"}
 
-## Along the way
-
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
-
-\[Your opening paragraph goes here.\]
-
-![A photo from the first morning of the Camino. 
-
-::: {layout-ncol="3"}
-
-![signage & abandoned boots](../images/day-03/IMG_0467.jpeg)
-
-![met my first english speakers!](../images/day-03/IMG_0500.jpeg)
-
-![strikin a pose on da path](../images/day-03/IMG_0497.jpeg)
-
-:::
-
-## Along the way
-
-\[Your story continues here.\]
-
-
-## Arriving in San Sebastián
-
-\[Where did you stay? What did you do that evening? What were your first impressions?\]
-
-
+![walked past my nice beach from yesterday](../images/day-03/IMG_0439.jpeg)
 
 ![hi ocean!](../images/day-03/IMG_0447.jpeg)
 
-::: {layout-ncol="2"}
+:::
+
+::: {layout-ncol="3"}
+
+![arrows and hydrangeas galore](../images/day-03/IMG_0457.jpeg)
+
+![got homemade bread, cheese, and mate from a mysterious cult! don't worry, they have a sister branch in boulder i promised to check out](../images/day-03/IMG_0460.jpeg)
+
+![signage & abandoned boots](../images/day-03/IMG_0467.jpeg)
+
+
+:::
+
+::: {layout-ncol="4"}
+
+![strikin a pose on da path](../images/day-03/IMG_0497.jpeg)
 
 ![town called orio or somethin like that](../images/day-03/IMG_0503.jpeg)
+
+![accidentally walked in on a baptism here](../images/day-03/IMG_0504.jpeg)
+
+![met my first english speakers!](../images/day-03/IMG_0500.jpeg)
+
+
+:::
+
+
+
+::: {layout-ncol="3"}
+
+![](../images/day-03/IMG_0509.jpeg)
+
+![played with this guy a minute](../images/day-03/IMG_0510.jpeg)
 
 ![gorgeous vinyard views](../images/day-03/IMG_0516.jpeg)
 
 :::
 
-::: {layout-ncol="2"}
+hostel wasnt open so obviously i got icecream and sat on the beach!
 
-![hostel wasnt open so obviously i got icecream and sat on the beach!](../images/day-03/IMG_0527.jpeg)
+::: {layout-ncol="3"}
+
+![](../images/day-03/IMG_0529.jpeg)
+
+![mango and kinder bueno, obviously](../images/day-03/IMG_0527.jpeg)
 
 ![big dinna for big walka](../images/day-03/IMG_0536.jpeg)
-
 
 :::
 

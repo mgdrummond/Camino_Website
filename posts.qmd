@@ -10,9 +10,10 @@ listing:
   fields: [image, title, date, description]
   filter-ui: false
   sort-ui: false
+  page-size: 100
 ---
 
-A day-by-day account of my Camino del Norte and Camino Primitivo — the places, people, landscapes, and little moments along the way.
+A day-by-day photo journal — the places, people, landscapes, and little moments along the way.
 
 ## The Journey
 

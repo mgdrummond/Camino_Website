@@ -15,47 +15,62 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 24 km (15 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
+i was still freaked out by how long the first day took and was going to try a municipal albergue in Deba, which are first come first served. so i was on the trail by 6 am.
 
-## Along the way
-
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\] \## The journey begins
-
-\[Your opening paragraph goes here.\]
-
-![Got freaked out by how long the first day took, so I started EARLY out of Zarautz](../images/day-04/IMG_0548.jpeg)
+the first section was along the coast so i had a beautiful sunrise over the water.
 
 ::: {layout-ncol="2"}
 
-![Went through a lot of vinyards in this area- tried some very sour grapes](../images/day-04/IMG_0574.jpeg)
+![](../images/day-04/IMG_0548.jpeg)
 
-![here's where I made a wrong turn and got called back by some other hikers](../images/day-04/IMG_0561.jpeg)
+![](../images/day-04/IMG_0557.jpeg)
+:::
+
+::: {layout-ncol="3"}
+
+![off she goes!](../images/day-04/IMG_0545.jpeg)
+
+![perdy](../images/day-04/IMG_0552.jpeg)
+
+![get used to it, legs](../images/day-04/IMG_0554.jpeg)
 
 :::
 
-## Along the way
 
-\[Your story continues here.\]
+::: {layout-ncol="4"}
+
+![one more sunrise pic, for good measure](../images/day-04/IMG_0558.jpeg)
+
+![and a moon rise? good stuff](../images/day-04/IMG_0559.jpeg)
+
+![here's where I made a wrong turn and got called back by some other hikers](../images/day-04/IMG_0561.jpeg)
+
+![couldn't get enough of spain's hydrangeas](../images/day-04/IMG_0563.jpeg)
+
+:::
+
 
 ::: {layout-ncol="2"}
 
 ![One of my favorite views](../images/day-04/IMG_0579.jpeg)
 
-![got glimpses of the ocean here and there](../images/day-04/IMG_0581.jpeg)
-
-:::
-
-::: {layout-ncol="2"}
-
-![cute farm house](../images/day-04/IMG_0566.jpeg)
-
-![i learned Spain has incredible hydrangeas -- they bloom all year round, theyre gigantic, and they're everywhere!](../images/day-04/IMG_0563.jpeg)
+![the ocean came in and out of view](../images/day-04/IMG_0577.jpeg)
 
 :::
 
 ::: {layout-ncol="3"}
 
+![cute farm house](../images/day-04/IMG_0566.jpeg)
+
+![Went through a lot of vinyards in this area- tried some very sour grapes](../images/day-04/IMG_0574.jpeg)
+
 ![While most of the route is really pretty countryside, there are plenty of highway crossings too!](../images/day-04/IMG_0583.jpeg)
+
+
+:::
+
+::: {layout-ncol="2"}
+
 
 ![Our albergue was an old train depot-- I got there so early that it didn't open for hours but this old lady kept us company](../images/day-04/IMG_0590.jpeg)
 
