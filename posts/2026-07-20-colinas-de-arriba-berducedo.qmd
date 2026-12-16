@@ -16,7 +16,7 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 23 km (15 miles)
 
-\ La Ruta de los Hospitales is considered the most intense part of the primitivo trail because of how exposed you are. walking ridgelines for fifteen miles there are no towns, water fountains, tree cover, services, or places to rest. there is a lower route you can take instead that is advised in poor weather. we got close to having to take that path, but instead we braved crazy winds and dense fog and walked the ridge.\]
+\ La Ruta de los Hospitales is considered the most intense part of the primitivo trail because of how exposed you are. walking ridgelines for fifteen miles there are no towns, water fountains, tree cover, services, or places to rest. there is a lower route you can take instead that is advised in poor weather. we got close to having to take that path, but instead we braved crazy winds and dense fog and walked the ridge.\
 
 
 ::: {layout-ncol="3"}
@@ -66,9 +66,10 @@ categories:
 
 :::
 
-::: {layout-ncol="4"}
+then the sun started peaking out
 
-![the sun started peeking out!](../images/day-18/IMG_1806.jpeg)
+::: {layout-ncol="3"}
+
 
 ![had to share the path with lots of cows](../images/day-18/IMG_1808.jpeg)
 
@@ -100,7 +101,7 @@ categories:
 
 ![not too shabby](../images/day-18/IMG_1858.jpeg)
 
-![here i ran into my italian (and one spaniard!) buddies as they stopped for lunch and we hiked the rest of the day together](..images/day-18/665113eb-7454-4c14-b0b3-ccbcd981c054.jpg)
+![here i ran into my italian (and one spaniard!) buddies as they stopped for lunch and we hiked the rest of the day together](../images/day-18/665113eb-7454-4c14-b0b3-ccbcd981c054.jpg)
 
 :::
 
@@ -108,7 +109,7 @@ categories:
 
 ![gang gang!](../images/day-18/70b7ddde-f1a3-46f5-990b-f51d6d592694.jpg)
 
-![](..images/day-18/860ae749-3b5d-4c0b-a3f0-3310c24125bc.jpg)
+![](../images/day-18/860ae749-3b5d-4c0b-a3f0-3310c24125bc.jpg)
 
 :::
 

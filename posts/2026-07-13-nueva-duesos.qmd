@@ -42,15 +42,13 @@ categories:
 
 
 
-:::{layout-ncol=4}
+:::{layout-ncol=3}
 
 ![we got lost in the maze of cuerres](../images/day-11/IMG_1122.jpeg)
 
 ![attempted a shortcut through the woods](../images/day-11/IMG_1126.jpeg)
 
 ![which turned out to be a very long cut](../images/day-11/IMG_1125.jpeg)
-
-![lots of stream hopping](../images/day-11/IMG_1128.jpeg)
 
 :::
 
@@ -69,7 +67,7 @@ categories:
 
 ::: {layout-ncol="2"}
 
-![water break](../images/day-11/IMG_1130.jpeg)
+![](../images/day-11/IMG_1130.jpeg)
 
 ![cute doggie too](../images/day-11/IMG_1135.jpeg)
 
@@ -92,15 +90,13 @@ categories:
 :::
 
 
-::: {layout-ncol="4"}
+::: {layout-ncol="3"}
 
 ![with the picos de europa in the background](../images/day-11/IMG_1152.jpeg)
 
 ![Jonas finding another "shortcut" (crazy bushwacking)](../images/day-11/IMG_1158.jpeg)
 
 ![me stuck in the weeds, not so sure about his shortcuts](../images/day-11/IMG_1161.jpeg)
-
-![](../images/day-11/IMG_1156.jpeg)
 
 :::
 

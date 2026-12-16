@@ -16,7 +16,7 @@ categories:
 - **Distance:** 20 km (13 miles)
 
 
-\[I was the first to hit the road this morning, after the best breakfast I'd had yet.\]
+\ I was the first to hit the road this morning, after the best breakfast I'd had yet.
 
 ::: {layout-ncol="2"}
 
@@ -48,7 +48,10 @@ categories:
 
 :::
 
-::: {layout-ncol="2"}
+::: {layout-ncol="3"}
+
+![sleepy fella](../images/day-14/IMG_1457.jpeg)
+
 
 ![pretty bridges ](../images/day-14/IMG_1472.jpeg)
 
@@ -56,21 +59,23 @@ categories:
 
 :::
 
-::: {layout-ncol="3"}
+::: {layout-ncol="4"}
 
 ![arrived early to the monastery so i camped out](../images/day-14/IMG_1474.jpeg)
 
-![some friends from last night came up after me and went right to sleep](../images/day-14/IMG_1477.jpeg)
 
 ![i got comfy and started my journalling for the day](../images/day-14/IMG_1478.jpeg)
-
-:::
-
-::: {layout-ncol="3"}
 
 ![](../images/day-14/IMG_1487.jpeg)
 
 ![the albergue keeper was an old old man who couldn't really talk or hear and yet he got all the pilgrims in all their languages situated and settled. he had lots of cats. ](../images/day-14/IMG_1479.jpeg)
+
+:::
+
+::: {layout-ncol="2"}
+
+
+![some friends from last night arrived a bit after me and went right to sleep ](../images/day-14/IMG_1477.jpeg)
 
 ![it was raining all evening, which was super magical sitting under the walkway of a 1,001 year old monastery, listing to the rain and doing yoga with this sweet silly italian lady ](../images/day-14/IMG_1480.jpeg)
 

@@ -9,7 +9,7 @@ categories:
 
 ## A very bad day
 
-\ got horribly ill and kept walking anyway \
+\ got horribly ill and kept walking anyway
 
 
 ## The route
@@ -20,16 +20,7 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 14 km (9 miles)
 
-\[today i woke up feeling horrible. i got ready to go on time and then realized i wasn't gonna make it. the albergue host was super nice and let me stay and go back to bed for a few hours thank god.\]
-
-## Along the way
-
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
-
-\[Your opening paragraph goes here.\]
-
-![A photo from the first morning of the Camino. 
+\ today i woke up feeling horrible. i got ready to go on time and then realized i wasn't gonna make it. the albergue host was super nice and let me stay and go back to bed for a few hours thank god.
 
 ::: {layout-ncol="3"}
 
@@ -40,11 +31,6 @@ categories:
 ![hanging out in the common room trying to decide if i needed to go to a hospital](../images/day-16/IMG_1561.jpeg)
 
 :::
-
-## Along the way
-
-\[Your story continues here.\]
-
 
 
 

@@ -42,17 +42,15 @@ categories:
 
 ![met up with some buddies, looking down on the reservoir we were about to walk down (and down and down) to](../images/day-19/IMG_1938.jpeg)
 
-![so far down](../images/day-19/IMG_1939.jpeg)
+![but we made it!!](../images/day-19/IMG_1956.jpeg)
 
-![even got to go through some weird little tunnels](../images/day-19/IMG_1948.jpeg)
+![and had a titanic moment](../images/day-19/IMG_1959.jpeg)
 
 :::
 
-::: {layout-ncol="4"}
+::: {layout-ncol="3"}
 
-![we made it!!](../images/day-19/IMG_1956.jpeg)
-
-![titanic moment](../images/day-19/IMG_1959.jpeg)
+![and even got to go through some weird little tunnels on the way](../images/day-19/IMG_1948.jpeg)
 
 ![next time i'll take the slide](../images/day-19/IMG_1963.jpeg)
 

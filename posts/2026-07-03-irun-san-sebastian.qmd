@@ -26,7 +26,7 @@ Being the overachiever that I am, I decided to walk a mile backwards and cross i
 
 ::: {layout-ncol="3"}
 
-![standing (technically) in France looking at Spain] (../images/day-01/IMG_9946.jpeg)
+![standing (technically) in France looking at Spain](../images/day-01/IMG_9946.jpeg)
 
 ![the first of thousands of yellow arrows i'd follow in the next month. why i chose white tennies for this trek is a mystery](../images/day-01/IMG_9949.jpeg)
 

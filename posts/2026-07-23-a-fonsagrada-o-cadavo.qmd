@@ -18,8 +18,6 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 26 km (16 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
-
 
 ::: {layout-ncol="3"}
 
@@ -55,7 +53,7 @@ categories:
 
 ![oops another treat](../images/day-21/IMG_2134.jpeg)
 
-![i walked the second half of the day with ___ from budapest and made me want to visit](../images/day-21/IMG_2136.jpeg)
+![i walked the second half of the day with a girl from budapest and made me want to visit](../images/day-21/IMG_2136.jpeg)
 
 :::
 

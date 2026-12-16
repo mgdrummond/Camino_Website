@@ -32,11 +32,12 @@ categories:
 
 ::: {layout-ncol="4"}
 
-![i walked by so much freaking corn this month](../images/day-22/IMG_2181.jpeg)
-
 ![beautiful trees](../images/day-22/IMG_2183.jpeg)
 
-![luckily you can be sick AND appreciate good lighting at the same time](../images/day-22/IMG_2186.jpeg)
+![i walked by so much freaking corn this month](../images/day-22/IMG_2181.jpeg)
+
+
+![luckily, you can be sick AND appreciate good lighting at the same time](../images/day-22/IMG_2186.jpeg)
 
 ![always yellow arrows](../images/day-22/IMG_2190.jpeg)
 
@@ -86,6 +87,6 @@ categories:
 
 :::
 
-![then met up with my buddies for a night on the town](../images/day-22/IMG_2224.jpeg)
+![then met up with my buddies for a night on the town. Jason, Hugo, Vivi, Jon, and Andreas](../images/day-22/IMG_2224.jpeg)
 
 [← Previous Day](2026-07-23-a-fonsagrada-o-cadavo.qmd) | [Next Day →](2026-07-25-lugo-san-ramao.qmd)

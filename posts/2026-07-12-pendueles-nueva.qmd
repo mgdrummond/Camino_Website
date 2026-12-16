@@ -16,16 +16,7 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 35 km (22 miles)
 
-\[Describe the day's walk, scenery, terrain, and weather.\]
 
-## Along the way
-
-\[Favorite views, towns, food, people you met, challenges, or funny moments.\]
-## The journey begins
-
-\[Your opening paragraph goes here.\]
-
-![A photo from the first morning of the Camino. 
 
 ::: {layout-ncol="2"}
 
@@ -62,7 +53,7 @@ THEN WE WALKED THROUGH THE TOWN OF POO
 
 ![SEE!?](../images/day-10/670360836_18170136643410231_8362245387296464486_n.jpg)
 
-![PLAYA DE POO (didn't get to go :( ))](../images/day-10/658759148_18139152370516137_3208000941444234594_n.jpg)
+![PLAYA DE POO (didn't get to go :( )](../images/day-10/658759148_18139152370516137_3208000941444234594_n.jpg)
 
 :::
 
@@ -72,7 +63,7 @@ THEN WE WALKED THROUGH THE TOWN OF POO
 
 ![](../images/day-10/IMG_1083.jpeg)
 
-![](../images/day-10/IMG_1085.jpeg)
+![cat nap](../images/day-10/IMG_1085.jpeg)
 
 ![it started raining so the pack covers went on](../images/day-10/IMG_1096.jpeg)
 
