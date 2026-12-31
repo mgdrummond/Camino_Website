@@ -1,7 +1,8 @@
 
-# A journey along the Camino de Santiago
+# A walk along the Camino de Santiago
 
 A collection of places, people, photographs, and memories from 1 month and 400 miles on the Camino.
+
 July 2026
 
 ------------------------------------------------------------------------
@@ -9,8 +10,13 @@ July 2026
 
 - [Follow the route](map.qmd)
 - [Flip through the daily journal](posts.qmd)
-- [Browse the photographs](gallery.qmd)
+- [Browse film photographs](gallery.qmd)
 - [About the journey](about.qmd)
 
+::: {layout-ncol="2"}
 
-![](images/day-01/IMG_0033.jpeg)
+![](images/day-01/IMG_5378.jpg)
+
+![](images/day-01/IMG_5403.jpg)
+
+:::

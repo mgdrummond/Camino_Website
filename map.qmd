@@ -62,8 +62,10 @@ stops <- stops[order(stops$stop_order), ]
 
 ## The Camino del Norte and Camino Primitivo
 
-The journey follows the northern coast of Spain before turning inland onto the Camino Primitivo toward Santiago de Compostela.
-Zoom in to see my walking routes uploaded from Garmin or click on a dot to show place names and walking distance for each day.
+My journey began on the French border, following the Camino del Norte along Spain's northern coast before turning inland onto the Camino Primitivo toward Santiago de Compostela. Along the way, I hiked through three distinct regions of northern Spain: the Basque Country, Asturias, and Galicia.
+
+Zoom in to see my daily walking routes, recorded using my Garmin watch, or click on a dot to view place names and daily walking distances.
+
 
 ```{r}
 
