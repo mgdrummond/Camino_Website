@@ -9,30 +9,39 @@ categories:
 
 ## The route
 
-**San Sebastin → Zarautz**
+**San Sebastian → Zarautz**
 
 - **Date:** July 5, 2026
 - **Route:** Camino del Norte
 - **Distance:** 25 km (16 miles)
 
+I left the hostel before 7am and on my way out of town I ran into the Saturday night party crowd that was stumbling home, and walked past the beach I'd laid on the day before.
+
 ::: {layout-ncol="2"}
 
-![walked past my nice beach from yesterday](../images/day-03/IMG_0439.jpeg)
+![walking past my nice beach from yesterday](../images/day-03/IMG_0439.jpeg)
 
 ![hi ocean!](../images/day-03/IMG_0447.jpeg)
 
 :::
 
+Pretty immediately it was back to up up up on mt igeldo -- i was starting to realize that calling the camino a walk was false advertisement.
+
+While walking, I usually felt like I was the only person for miles and miles. You feel very free and alone. And yet, whenever I stopped to take a break it seemed like suddenly there were pilgrims coming out of the woodwork and one or two or three would pass me, offering a "buen camino!" and then moving along.
+
+I stopped at a roadside house that had a "welcome pilgrims" sign out front, which turned out to be a cult. but at least this cult had delicious homemade treats to share!
+
 ::: {layout-ncol="3"}
 
 ![arrows and hydrangeas galore](../images/day-03/IMG_0457.jpeg)
 
-![got homemade bread, cheese, and mate from a mysterious cult! don't worry, they have a sister branch in boulder i promised to check out](../images/day-03/IMG_0460.jpeg)
+![got homemade bread, cheese, and maté from a mysterious cult! don't worry, they have a sister branch in boulder that i promised to check out](../images/day-03/IMG_0460.jpeg)
 
 ![signage & abandoned boots](../images/day-03/IMG_0467.jpeg)
 
-
 :::
+
+I met my first walking buddies today -- a nice couple from France who were super refreshing to talk to in English after I'd spent the last few days stumbling through in Spanish. The woman was pregnant which was about the most badass thing I could imagine.
 
 ::: {layout-ncol="4"}
 
@@ -42,8 +51,7 @@ categories:
 
 ![accidentally walked in on a baptism here](../images/day-03/IMG_0504.jpeg)
 
-![met my first english speakers!](../images/day-03/IMG_0500.jpeg)
-
+![met my first walking buddies!](../images/day-03/IMG_0500.jpeg)
 
 :::
 
@@ -51,7 +59,7 @@ categories:
 
 ::: {layout-ncol="3"}
 
-![](../images/day-03/IMG_0509.jpeg)
+![a lot of waterways and bridges](../images/day-03/IMG_0509.jpeg)
 
 ![played with this guy a minute](../images/day-03/IMG_0510.jpeg)
 
@@ -59,7 +67,9 @@ categories:
 
 :::
 
-hostel wasnt open so obviously i got icecream and sat on the beach!
+On the way into town, on a hill overlooking Zarautz, a nice old italian biker man told me happy fourth of july, although a day late.
+
+My hostel wasn't open when i arrived, so obviously i marched myself immediately to the ice cream stand i'd eyed on the way in, got a double scoop and sat on the beach!
 
 ::: {layout-ncol="3"}
 
@@ -70,6 +80,8 @@ hostel wasnt open so obviously i got icecream and sat on the beach!
 ![big dinna for big walka](../images/day-03/IMG_0536.jpeg)
 
 :::
+
+It was hot as heck and i had no idea how everyone else wasn't constantly wiping sweat away. It was maddening to know that a big part of my heavy pack was a fleece jacket! wth was i going to do with that?!
 
 
 [← Previous Day](2026-07-04-san-sebastian-rest-day.qmd) | [Next Day →](2026-07-06-zarautz-deba.qmd)

@@ -16,6 +16,7 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 29 km (18 miles)
 
+Kat & Manu wanted to keep chatting us up all morning but we had a long day ahead and eventually got out of our strange gypsy wagon dreamscape 
 
 ::: {layout-ncol="3"}
 
@@ -30,7 +31,7 @@ categories:
 
 :::{layout-ncol=4}
 
-![big churches and small](../images/day-11/IMG_1116.jpeg)
+![big churches](../images/day-11/IMG_1116.jpeg)
 
 ![and small](../images/day-11/IMG_1121.jpeg)
 
@@ -41,12 +42,11 @@ categories:
 :::
 
 
-
 :::{layout-ncol=3}
 
 ![we got lost in the maze of cuerres](../images/day-11/IMG_1122.jpeg)
 
-![attempted a shortcut through the woods](../images/day-11/IMG_1126.jpeg)
+![and jonas was sure we could find a shortcut through the woods](../images/day-11/IMG_1126.jpeg)
 
 ![which turned out to be a very long cut](../images/day-11/IMG_1125.jpeg)
 
@@ -60,9 +60,9 @@ categories:
 
 :::
 
-## Along the way
+once we escaped cuerres and got back to the coast, the next section was just stunningly beautiful.
 
-\ once we escaped cuerres and got back to the coast, this section was just stunningly beautiful
+sometimes there is a split in the path, on the norte it was often a longer but prettier coastal path vs a more direct inland path. i usually picked the coastal routes
 
 
 ::: {layout-ncol="2"}
@@ -72,6 +72,8 @@ categories:
 ![cute doggie too](../images/day-11/IMG_1135.jpeg)
 
 :::
+
+Jonas was running toward wifi bc he had a business call to catch and i was trying to keep up but also trying to soak up every vista
 
 ::: {layout-ncol="2"}
 
@@ -83,11 +85,13 @@ categories:
 
 ::: {layout-ncol="2"}
 
-![Jonas was running toward wifi bc he had a business call and i was trying to keep up but also soak up every vista](../images/day-11/IMG_1145.jpeg)
+![](../images/day-11/IMG_1145.jpeg)
 
 ![more more more](../images/day-11/IMG_1149.jpeg)
 
 :::
+
+it was pretty brutal up and down hills along the coast -- like an exhausting roller coaster
 
 
 ::: {layout-ncol="3"}
@@ -108,27 +112,38 @@ categories:
 
 :::
 
-::: {layout-ncol="4"}
+
+::: {layout-ncol="2"}
 
 ![gorgeous](../images/day-11/IMG_1171.jpeg)
 
-![gorgeous](../images/day-11/IMG_1172.jpeg)
+![more gorgeous brutal hills](../images/day-11/IMG_1172.jpeg)
+
+:::
+
+somehow we missed the cutoff to head off the coast and in toward Ribadesella, so lisa suggested we take a shortcut across a pasture. the oklahoman in me was scared we would get shot but she told me this was a very american way of thinking and that it was totally fine...
+
+::: {layout-ncol="2"}
 
 ![horz](../images/day-11/IMG_1178.jpeg)
 
-![Lisa taking a short cut across someone's farm. the oklahoman in me was scared we would get shot but she told me this was a very american way of thinking and that it was totally fine...](../images/day-11/IMG_1182.jpeg)
+![Lisa taking a short cut across someone's farm. ](../images/day-11/IMG_1182.jpeg)
 
 :::
 
 ::: {layout-ncol="3"}
 
-![made it to ribadesella and stopped at a panaderia for some snackies and a break on the boardwalk](../images/day-11/IMG_1184.jpeg)
+![we made it to ribadesella and stopped at a panaderia for some snackies and a break on the beach boardwalk](../images/day-11/IMG_1184.jpeg)
 
-![here i left jonas and lisa behind (love-bird camping incoming) so lots of selfies. now hehe ](../images/day-11/IMG_1195.jpeg)
+![here i left jonas and lisa behind (love-bird camping incoming) so lots of selfies now hehe ](../images/day-11/IMG_1195.jpeg)
 
 ![what else is a girl to do walking alone?](../images/day-11/IMG_1204.jpeg)
 
 :::
+
+i was exhausted but i'd booked an albergue that was still 6 or 8 miles ahead, so on i went
+
+there were more ocean-side hills, although much gentler after ribadesella, and just so beautiful
 
 
 ::: {layout-ncol="3"}
@@ -141,6 +156,10 @@ categories:
 
 :::
 
+i basically dragged myself into town (of course the last km was uphill), and got to the albergue after 6pm which is a super long day. usually you arrive by 3
+
+and i ran into treasure & jacob from two nights before which was a lovely surprise!
+
 ::: {layout-ncol="4"}
 
 ![getting into town](../images/day-11/IMG_1226.jpeg)
@@ -149,9 +168,11 @@ categories:
 
 ![example of albergue rules and expectations](../images/day-11/IMG_1234.jpeg)
 
-![rare example of a bathroom without stalls](../images/day-11/IMG_1235.jpeg)
+![rare example of a single use albergue bathroom, luxurious](../images/day-11/IMG_1235.jpeg)
 
 :::
+
+our communal meal was delicious but i thought it was just a little bit evil to feed heaping bowls of lentils to 20 people sharing a room... oh well!
 
 [← Previous Day](2026-07-12-pendueles-nueva.qmd) | [Next Day →](2026-07-14-duesos-villaviciosa.qmd)
 

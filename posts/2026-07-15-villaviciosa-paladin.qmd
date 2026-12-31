@@ -2,14 +2,10 @@
 title: "Day 13: Villaviciosa to Paladin"
 date: 2026-07-15
 image: "../images/day-13/IMG_1435.jpeg"
-description: "starting the primitivo"
+description: "starting the camino primitivo"
 categories:
   - Camino Primitivo
 ---
-
-## The journey begins
-
-\ Today I switched from the camino del norte to the camino primitivo. there are two paths for the norte here, you can go from Villaviciosa either through Oviedo or Gijon to the north. Meanwhile the primitivo begins in Oviedo. I had been told by several people that I should try switching to the primitivo bc of the change in landscape and smaller crowds, more remote. i figured why not? so my first two weeks were on the norte and my last two on the primitivo.\
 
 
 ## The route
@@ -20,12 +16,21 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 26 km (17 miles)
 
-\ i hated oviedo
+on my way out of town i ran into Liam, who was (as usual) making a giant ham sandwich for himself on a park bench. i couldn't tell you how many times i'd come across him doing just that...
+
+## Changing course
+
+Today I switched from the camino del norte to the camino primitivo. there are two paths for the norte from villaviciosa (where my waterless albergue was), you can either go through Oviedo to the south or Gijon to the north. Meanwhile the camino primitivo begins in Oviedo. I had been told by several people that I should try switching to the primitivo bc of the change in landscape (more mountainous and away from the coasts), smaller crowds (the primitivo is a less popular route), more remote (less towns and amenities). i figured, why not? so my first two weeks were on the norte and my second two would be on the primitivo.
+
+but turned out,
+i hated oviedo.
+
+this could be bc i was super thirsty since my albergue didnt have any water (and apparently there's no water fountains in oviedo) but also getting there was scary (big city w lots of highways on the outskirts) and the rain put me in a bad mood.
 
 ::: {layout-ncol="5"}
-![getting there was scary (big city w lots of highways on the outskirts)](../images/day-13/IMG_1372.jpeg)
+![scary highway walking](../images/day-13/IMG_1372.jpeg)
 
-![it was stinky and crowded and raining and i failed at my jumpshot and i was super thirsty bc my albergue didnt have any water and apparently there's no water fountains in oviedo ](../images/day-13/IMG_1403.jpg)
+![it was stinky and crowded and raining and i failed at my jumpshot](../images/day-13/IMG_1403.jpg)
 
 ![this guy was fine](../images/day-13/IMG_1416.jpeg)
 
@@ -35,7 +40,9 @@ categories:
 
 :::
 
-![i hiked as fast i could to gtfo of that place](../images/day-13/IMG_1425.jpeg)
+i hiked as fast i could to gtfo of that place
+
+![](../images/day-13/IMG_1425.jpeg)
 
 ::: {layout-ncol="2"}
 
@@ -49,7 +56,7 @@ categories:
 
 ![deep breaths deep breaths](../images/day-13/IMG_1433.jpeg)
 
-![probably shouldve stopped for a massage but kinda freaky](../images/day-13/IMG_1430.jpeg)
+![probably should've stopped for a massage but kinda freaky](../images/day-13/IMG_1430.jpeg)
 
 ![aw look at the pretty flowers see?](../images/day-13/IMG_1435.jpeg)
 
@@ -57,6 +64,7 @@ categories:
 
 :::
 
+in the first two weeks i double checked my route pretty often on a map, but by now i was basically fully relying on the arrows. i'd gotten more comfortable looking out for them and more familiar with what camino paths tend to look like. although at one point today, some folks at a bar patio told me i was going the wrong way haha which was super nice of them
 
 ::: {layout-ncol="3"}
 
@@ -68,14 +76,18 @@ categories:
 
 :::
 
+eventually i got to my albergue, where i dipped my feet in a cold stream and became a human again
+
 ::: {layout-ncol="3"}
 
-![maybe i just need some food](../images/day-13/IMG_1441.jpeg)
+![maybe i just needed some food](../images/day-13/IMG_1441.jpeg)
 
 ![and some nice people to talk to](../images/day-13/IMG_1442.jpeg)
 
 ![and this big cachopo which is just layers of meat and cheese stacked up and then fried... cant be bad](../images/day-13/IMG_1443.jpeg)
 
 :::
+
+since this was the typical first stage of the camino primitivo, everyone i met at the albergue was on their very first day of their camino. it was strange to be two weeks in and meeting all these fresh pilgrims -- although two girls didn't believe i'd been on the trail for two weeks because i looked too clean! huge compliment haha 
 
 [← Previous Day](2026-07-14-duesos-villaviciosa.qmd) | [Next Day →](2026-07-16-paladin-cornellana.qmd)

@@ -15,6 +15,7 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 35 km (22 miles)
 
+i'd had a fever last night and not much sleep so it turned into a tough 22 miles
 
 ::: {layout-ncol="4"}
 
@@ -28,7 +29,9 @@ categories:
 
 :::
 
-\ then the sun came out! \
+then the sun came out and made me feel a bit better
+
+i walked alone for most of the day, and took a long cut to see yet another abandoned church in the woods. after that i ran into my buddies and walked with them for a bit
 
 ::: {layout-ncol="4"}
 
@@ -36,14 +39,13 @@ categories:
 
 ![i walked by so much freaking corn this month](../images/day-22/IMG_2181.jpeg)
 
-
 ![luckily, you can be sick AND appreciate good lighting at the same time](../images/day-22/IMG_2186.jpeg)
 
 ![always yellow arrows](../images/day-22/IMG_2190.jpeg)
 
 :::
 
-\ then my sick really caught up with me. suddenly i couldn't take another step and just collaposed on the side of the road. told my buddies to keep on keepin on
+then my sick really caught up with me. suddenly i couldn't take another step and just collapsed on the side of the road and told my buddies to keep on keepin on
 
 ::: {layout-ncol="3"}
 
@@ -51,9 +53,11 @@ categories:
 
 ![feeling terrible](../images/day-22/IMG_2194.jpeg)
 
-![gotta keep on walking anyway](../images/day-22/IMG_2199.jpeg)
+![i sat there a bit comatose for about an hour but then had to keep on keepin on](../images/day-22/IMG_2199.jpeg)
 
 :::
+
+i pretty much crawled into lugo
 
 ::: {layout-ncol="4"}
 
@@ -67,26 +71,32 @@ categories:
 
 :::
 
-\ lugo is an important stage because it marks 100 km to santiago de compostela. many pilgrims start their journey here because to get the official pilgrimage certificate, all you need is to walk 100 km (approximately 5 days)
+Lugo is an important stage because it marks 100 km to santiago de compostela. many pilgrims start their journey here because to get the official pilgrimage certificate, all you need is to walk 100 km (approximately 5 days)
 
-\ i showered and collapsed in bed feeling totally dead. i rested for a while then went out in search of food \
+i showered and collapsed in bed feeling totally dead. i rested for a while then went out in search of food. but instead of food i got sucked into the amazing historic old town which gave me a second wind
 
-\ instead of food i got sucked into the amazing historic roman walled section of Lugo 
+Lugo has these incredible stone walls circling the inner section of the town, built by the romans in the 3rd century! they're about 35ft tall and have a walkway on top that you can still stroll along, super amazing
 
-::: {layout-ncol="5"}
+::: {layout-ncol="4"}
 
 ![somehow found the energy to do a tour of this cathedral](../images/day-22/IMG_2209.jpeg)
 
-![](../images/day-22/IMG_2211.jpeg)
+![there were all sorts of amazing architectural styles inside](../images/day-22/IMG_2211.jpeg)
 
-![](../images/day-22/IMG_2212.jpeg)
+![this super elaborate statue is the patroness of the city -- Our Lady of the Big Eyes](../images/day-22/IMG_2212.jpeg)
 
-![then went to a service at another](../images/day-22/IMG_2207.jpeg)
-
-![a little too much chanting for my tastes](../images/day-22/IMG_2215.jpeg)
+![then suddenly it was 8 o'clock mass so i sat down to join-- a little too much chanting for my tastes](../images/day-22/IMG_2215.jpeg)
 
 :::
 
-![then met up with my buddies for a night on the town. Jason, Hugo, Vivi, Jon, and Andreas](../images/day-22/IMG_2224.jpeg)
+::: {layout-ncol="2"}
+
+![](../images/day-22/IMG_2207.jpeg)
+
+![then met up with my buddies for a night on the town. Jason, Hugo, Vivi, Jon, and Andreas on top of the roman walls](../images/day-22/IMG_2224.jpeg)
+
+:::
+
+we found a delicious tapas spot on a super lively street and had a great night
 
 [← Previous Day](2026-07-23-a-fonsagrada-o-cadavo.qmd) | [Next Day →](2026-07-25-lugo-san-ramao.qmd)

@@ -7,8 +7,7 @@ categories:
   - Camino Primitivo
 ---
 
-\ a fonsagrada to o cadavo -- who came up with these names?? \
-
+a fonsagrada to o cadavo -- who came up with these names??
 
 ## The route
 
@@ -23,7 +22,7 @@ categories:
 
 ![it was super foggy walking out of town in the morning](../images/day-21/IMG_2048.jpeg)
 
-![i felt terrible ](../images/day-21/IMG_2051.jpeg)
+![i had a short night and felt pretty terrible ](../images/day-21/IMG_2051.jpeg)
 
 ![so foggy!](../images/day-21/IMG_2056.jpeg)
 
@@ -53,7 +52,7 @@ categories:
 
 ![oops another treat](../images/day-21/IMG_2134.jpeg)
 
-![i walked the second half of the day with a girl from budapest and made me want to visit](../images/day-21/IMG_2136.jpeg)
+![i walked the second half of the day with Dorothy from budapest and made me want to visit](../images/day-21/IMG_2136.jpeg)
 
 :::
 
@@ -67,13 +66,13 @@ categories:
 
 :::
 
-\ a classic evening routine (minus the laundry)
+had a classic evening routine (minus the laundry)
 
 ::: {layout-ncol="4"}
 
 ![i ate a lot of flat peaches](../images/day-21/IMG_2151.jpeg)
 
-![planned my route for the following day](../images/day-21/IMG_2156.png)
+![planned my route for the following day-- only 8 hours 10 minutes according to mapy](../images/day-21/IMG_2156.jpeg)
 
 ![took care of my blisters](../images/day-21/IMG_2157.jpeg)
 
@@ -81,6 +80,8 @@ categories:
 
 :::
 
-\ unfortunately i got pretty sick that night and had a terrible sleep. i was still telling myself it was a hangover but this was wishful thinking \
+for some reason there was a bagpipe and cymbals concert right outside my window starting at 9:30pm so that was interesting
+
+and unfortunately i got pretty sick that night and didn't get much sleep. i was still telling myself it was a hangover but this was wishful thinking
 
 [← Previous Day](2026-07-22-castro-a-fonsagrada.qmd) | [Next Day →](2026-07-24-o-cadavo-lugo.qmd)

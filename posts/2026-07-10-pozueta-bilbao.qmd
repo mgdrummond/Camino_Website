@@ -15,6 +15,8 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 30 km (19 miles)
 
+Today we walked back to my starting point in Bilbao which was a little surreal-- it only took a week to make it back!
+
 ![over the river and through the woods](../images/day-08/IMG_0840.jpeg)
 
 ::: {layout-ncol="3"}
@@ -40,11 +42,13 @@ right about here they got comfortable enough to start making fun of my impeccabl
 ![](../images/day-08/IMG_0836.jpeg)
 
 
-![civilization! a vending machine just for pilgrims at the top of a big ol hill](../images/day-08/IMG_0854.jpeg)
+![civilization! we found an ancient looking vending machine just for pilgrims at the top of a big ol hill](../images/day-08/IMG_0854.jpeg)
 
 ![gotta get the group pics how you can](../images/day-08/IMG_0867.jpeg)
 
 :::
+
+turns out there's (of course) a long long hill up toward bilbao and a long long hill down into the city
 
 ::: {layout-ncol="4"}
 
@@ -58,6 +62,10 @@ right about here they got comfortable enough to start making fun of my impeccabl
 
 :::
 
+this was the final stop for many members of our group so we had a great big final supper together before going separate ways -- the Endo's were flying to Santiago (i told them i'm pretty sure that's cheating), Ava was transferring to the Frances route, and Els was meeting her daughter in Bilbao for a few days before carrying on.
+
+it's amazing the kind of bonds you can build with people in just a few days, just walking and talking and eating together -- it's so rare to have that kind of undistracted time with people these days and it felt very special.
+
 
 ::: {layout-ncol="3"}
 
@@ -66,9 +74,7 @@ right about here they got comfortable enough to start making fun of my impeccabl
 
 ![celebratory tinto de verano](../images/day-08/bd285b18-931a-4ec5-937d-c28647e47857.jpg)
 
-![and delicious final supper](../images/day-08/IMG_0897.jpeg)
-
-this was the final stop for many members of our group so we had a great big final supper together before going separate ways
+![and delicious final supper of paella & txakoli](../images/day-08/IMG_0897.jpeg)
 
 
 [← Previous Day](2026-07-09-mendata-pozueta.qmd) | [Next Day →](2026-07-11-bilbao-pendueles.qmd)

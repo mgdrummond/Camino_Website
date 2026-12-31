@@ -2,7 +2,7 @@
 title: "Day 9: La Franca to Pendueles"
 date: 2026-07-11
 image: "../images/day-09/IMG_1008.jpeg"
-description: "a blabla car & sleeping with 8 priests"
+description: "a blabla car & and a very holy house"
 categories:
   - Camino del Norte
 ---
@@ -15,9 +15,10 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 8 km (5 miles)
 
-\ today I looked at the miles between me and santiago de compostela (really super far away). I'd known I didn't have enough time to do the whole route (it takes 5 or 6 weeks) so I knew I'd have to skip some portions. Today was the day. I booked a bus to santander but then got too antsy to wait for it and instead found a ride with a random woman who was driving to the coast. 
+today I looked at the miles between me and santiago de compostela (really super far away). I'd known I didn't have enough time to do the whole route (it takes 5 or 6 weeks and i only had 4) and knew I'd have to skip some portions. Today was the day. i'd planned to give myself a rest day in Bilbao but woke up in my steaming hot hostel and felt antsy to get on my way.
 
-The service is called BlaBla Car (yep, and yes she did talk a lot) and three strangers met at her house and piled in her tiny car for an hour or two of driving. i was frantically trying to figure out where to have her drop me off -- talking in spanish with her while googling like a mad man and getting car sick. eventually i told her to drop me at La Franca, a tiny town on the trail close to the coast. off i got on the side of the road, picked up a sandwich from a restaurant, and started a-walkin again.
+I booked a bus to Santander, a coastal city about a week's walk from Bilbao along the norte, but then got too restless to wait for it and instead found a ride with a random lady who was driving to the coast (Llanes). The service is called BlaBla Car (yep, and yes she did talk a lot), basically a long distance car pooling situation, where three strangers (me!) met at her house and piled in her tiny car for an hour or two of driving, getting off at various stops along the way. i got a message from her 45 minutes before she was leaving and it was a 30 minute walk to her house so i scrambled out of bed and got on my way. of course it was one insane hill the whole way to her apartment so i showed up drenched in sweat to find two women who spoke zero english beckoning me into their car. alrighty then
+
 
 ::: {layout-ncol=3}
 
@@ -28,9 +29,9 @@ The service is called BlaBla Car (yep, and yes she did talk a lot) and three str
 ![our weird little car ride](../images/day-09/IMG_0907.jpeg)
 
 
-
-
 :::
+
+i was frantically trying to figure out where to have her drop me off -- distractedly answering her questions in spanish while googling albergues and route distances like a mad man and also getting car sick. eventually i asked her to drop me off at La Franca, a tiny town on the trail close to the coast. off i got on the side of the road, picked up a sandwich from a restaurant, and started a-walkin again.
 
 ::: {layout-ncol="4"}
 
@@ -52,9 +53,11 @@ The service is called BlaBla Car (yep, and yes she did talk a lot) and three str
 
 :::
 
+it looks very peaceful (and it was!) but i was also being followed by a MOB of schoolkids that were on their way to a beach day 
+
 ::: {layout-ncol="4"}
 
-![looks very peaceful (and it was!) but i was being followed by a MOB of schoolkids that were on their way to a beach day ](../images/day-09/IMG_0926.jpeg)
+![unpictured: mob of yelling kids](../images/day-09/IMG_0926.jpeg)
 
 ![the cows didn't seem to mind](../images/day-09/IMG_0931.jpeg)
 
@@ -64,11 +67,15 @@ The service is called BlaBla Car (yep, and yes she did talk a lot) and three str
 
 :::
 
+then i reached the tiny tiny town of pendueles with the albergue i'd picked out on the road, and it turned out to be one of my very favorites of the trip -- aves de paso
+
+here i met lots of new people that I'd be seeing over the next week here and there-- Liam, who'd been walking from his home in bordeaux, and who i'd see on and off for the rest of my trek; Lisa, a bus driver from Belgium; Jonas, from California; Jacob & Treasure, from Kentucky; and an older couple who'd been walking since Easter from their home in Holland!
+
 ::: {layout-ncol="3"}
 
-![another one of my favorite albergues -- aves de paso ](../images/day-09/IMG_0980.jpeg)
+![the albergue](../images/day-09/IMG_0980.jpeg)
 
-![met lots of new people I'd be seeing over the next week here and there! had some good group songs going too](../images/day-09/IMG_1005.jpeg)
+![had some good group songs going too](../images/day-09/IMG_1005.jpeg)
 
 ![and a really sweet cat who i'm pretty sure was a human in disguise](../images/day-09/IMG_0988.jpeg)
 
@@ -78,23 +85,23 @@ The service is called BlaBla Car (yep, and yes she did talk a lot) and three str
 
 ![my room](../images/day-09/IMG_0997.jpeg)
 
-
-![I met the dutch couple across from me who had been walking from their home starting at EASTER!](../images/day-09/IMG_0999.jpeg)
+![our lovely communal meal](../images/day-09/IMG_0998.jpeg)
 
 ![plus dormir tea!](../images/day-09/IMG_1002.jpeg)
 
 :::
 
-stayed with a group of seminary students from the US walking to Santiago in full garb
+i kept hearing people joke about being followed by priests in scary robes and then suddenly there they were -- a priest and his seminary students walking to Santiago in their full-length black robes! the albergue had run out of beds but you can't turn away priests so they slept on the floor and outside in the garden
 
 ::: {layout-ncol="2"}
 
-![here's liam (who I'd see off and on for the rest of my trip) teaching them his preferred cig rolling technique. might be going to hell for that... ](../images/day-09/IMG_0995.jpeg)
+![here's liam teaching his preferred cig rolling technique. might be going to hell for that... ](../images/day-09/IMG_0995.jpeg)
 
-![they sung us a goodnight hymn](../images/day-09/IMG_1008.jpeg)
-
+![they sung us an evening hymn](../images/day-09/IMG_1008.jpeg)
 
 :::
+
+someone had left a scallop shell behind so i took it with me as my little pilgrim token
 
 [← Previous Day](2026-07-10-pozueta-bilbao.qmd) | [Next Day →](2026-07-12-pendueles-nueva.qmd)
 

@@ -16,7 +16,9 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 13 km (8 miles)
 
-\ i decided to do a short day and try to get some more rest. plus i wanted to stay at this ancient albergue by a river that was on the outskirts of arzua, the main stage where pilgrims stay \
+i had planned for a 30km day but decided to split it up into two short ones and try to get some more rest-- i'd be a day late getting to Santiago but that's no problem. plus i wanted to stay at this ancient albergue by a river that was only 8 miles away on the outskirts of arzua, the main stage where pilgrims stay.
+
+i woke up feeling a lot better but was still glad to have an easier day
 
 ::: {layout-ncol="2"}
 
@@ -26,9 +28,13 @@ categories:
 
 :::
 
+gradually i was starting to notice more pilgrims on the path. for the entire norte and most of the primitivo i'd been alone on the trail the majority of the time, but now i was seeing bigger groups here and there. the primitivo joins the frances trail, which is the most popular route, in Melide so with many more people the vibe of the trail starts to change as you get nearer.
+
+i hung out, soaking my feet in the river outside the albergue since i arrived before it opened. it was super peaceful until a big group of bros came up and said "AYO PISCINAAA" and all jumped in haha, which happened about every 30 minutes for the rest of the day as new people discovered it. it was super hot out so everyone was glad to see a river
+
 ::: {layout-ncol="3"}
 
-![the bridge!](../images/day-25/IMG_2300.jpeg)
+![medieval bridge!](../images/day-25/IMG_2300.jpeg)
 
 ![soaking my little feeties in the cold water](../images/day-25/IMG_2283.jpeg)
 
@@ -36,9 +42,11 @@ categories:
 
 :::
 
-\ the albergue campus \
+here's part of the albergue campus (officially, Albergue de la Xunta de Galicia de Ribadiso da Baixo), which dates back to the 13th and 14th century
 
-::: {layout-ncol="5"}
+i sat watching the pilgrims go by all afternoon and was astounded by how many there were compared to earlier parts of my trek -- it was a near constant click clacking of hiking poles on stone
+
+::: {layout-ncol="4"}
 
 ![where i sat outside my window journaling ](../images/day-25/IMG_2304.jpeg)
 
@@ -50,17 +58,19 @@ categories:
 
 :::
 
-\ dinner! \
+i walked up the street to the only restaurant for dinner
 
 ::: {layout-ncol="3"}
 
-![mm beans, my roommates will love this](../images/day-25/IMG_2294.jpeg)
+![mm lentils, my roommates will love this](../images/day-25/IMG_2294.jpeg)
 
-![](../images/day-25/IMG_2295.jpeg)
+![some grilled hake](../images/day-25/IMG_2295.jpeg)
 
 ![dessert!](../images/day-25/IMG_2297.jpeg)
 
 :::
+
+this albergue was about 3km before arzua, the primary stopover for this stage, so most people passed it by. but i was shocked that our big bunkroom had 60 beds but only 8 of us staying there
 
 
 [← Previous Day](2026-07-26-san-ramao-melide.qmd) | [Next Day →](2026-07-28-ribadiso-santa-irene.qmd)

@@ -16,13 +16,13 @@ categories:
 - **Route:** Camino del Norte
 - **Distance:** 35 km (22 miles)
 
-
+today was a gorgeous and very long walk through rolling green hills with white rock formations clustered all around, lots of cute cows, and some beautiful seaside cliffs
 
 ::: {layout-ncol="2"}
 
 ![beautiful walk through fields at the start of the day](../images/day-10/IMG_1039.jpeg)
 
-![with lots of cute cows to keep us company (and the Picos de Europa in the back!)](../images/day-10/IMG_1046.jpeg)
+![with lots of sweet cows to keep us company (and the Picos de Europa in the back!)](../images/day-10/IMG_1046.jpeg)
 
 :::
 
@@ -31,23 +31,26 @@ categories:
 ![then it turned into a gorgeous seaside cliff walk](../images/day-10/IMG_1060.jpeg)
 
 ::: {layout-ncol="2"}
-![water break](../images/day-10/IMG_1061.jpeg)
 
-![water break](../images/day-10/IMG_1089.jpeg)
+![walking through a nice little town with a deceptive amount of hills](../images/day-10/IMG_1061.jpeg)
+
+![the sea!](../images/day-10/IMG_1089.jpeg)
 
 :::
 
 ::: {layout-ncol="3"}
 
-![](../images/day-10/IMG_1065.jpeg)
+![another tiny town](../images/day-10/IMG_1065.jpeg)
 
-![stopped at a chocolateria of course](../images/day-10/IMG_1066.jpeg)
+![stopped at a chocolateria in Llanes, of course](../images/day-10/IMG_1066.jpeg)
 
 ![and getting fresh OJ any chance i get](../images/day-10/IMG_1068.jpeg)
 
 :::
 
-THEN WE WALKED THROUGH THE TOWN OF POO
+i happened to run into lisa and jonas in a marketplace in Llanes and then we walked the rest of the day together, indluding..
+
+WALKING THROUGH THE TOWN OF POO
 
 ::: {layout-ncol="2"}
 
@@ -56,6 +59,10 @@ THEN WE WALKED THROUGH THE TOWN OF POO
 ![PLAYA DE POO (didn't get to go :( )](../images/day-10/658759148_18139152370516137_3208000941444234594_n.jpg)
 
 :::
+
+then we stopped for a picnic across from a church standing over a lake, bought some roadside cherries, and looked all over for albergues but the very few hostels around Llanes were full bc of a festival that was going on.
+
+it started raining for the first time since my very first day.
 
 ::: {layout-ncol="4"}
 
@@ -69,16 +76,23 @@ THEN WE WALKED THROUGH THE TOWN OF POO
 
 :::
 
+we got so desperate for a place to stay that i followed up on a lead someone had talked about the night before-- they'd seen a flyer for a 3 bed albergue that had cryptically little information, not even an address. i whatsapped them and they eventually sent us a pin to a random unmarked road, and then some interesting directions 
 
 ::: {layout-ncol="3"}
 
-![we stayed in a wagon](../images/day-10/IMG_1098.jpeg)
-
 ![with cray cray instructions to get there](../images/day-10/IMG_1069.png)
 
-![comparing our blisters](../images/day-10/7c14c9bb-58d5-4c70-a36f-ac615ca3c8e9.jpg)
+![it turned out their pilgrim beds were in a tiny wagon in their backyard](../images/day-10/IMG_1098.jpeg)
+
+![comparing our blisters and realizing i have sun rash :) ](../images/day-10/7c14c9bb-58d5-4c70-a36f-ac615ca3c8e9.jpg)
 
 :::
+
+and there were all sorts of funky things about this stay -- just the three of us who'd met the day before and a very hippy dippy Spanish couple. Cold outdoor shower in the rain, gypsy wagon that looked like a fortune teller would walk out of at any moment, compost outhouse, host who doctored our blisters and asked deep questions in spanish, and who woke us up in the morning by playing a flute outside our wagon...
+
+and drew a "stamp" for each of us
+
+![kat drew the pink & green "abrazo del bosque" in our camino credentials](../images/day-10/IMG_6617.jpeg)
 
 
 [← Previous Day](2026-07-11-bilbao-pendueles.qmd) | [Next Day →](2026-07-13-nueva-duesos.qmd)

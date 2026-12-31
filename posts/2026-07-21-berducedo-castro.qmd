@@ -21,10 +21,11 @@ categories:
 
 ![walked past my little church again](../images/day-19/IMG_1911.jpeg)
 
-![and somebody with a little more sun on their clothes than me](../images/day-19/IMG_1912.jpeg)
+![and somebody with a little more sun on their laundry than me](../images/day-19/IMG_1912.jpeg)
 
 :::
 
+the first 5km was more pretty farmland
 
 ::: {layout-ncol="4"}
 
@@ -38,15 +39,19 @@ categories:
 
 :::
 
+then i got to the top of a ridge, where you could see way way down to a reservoir that we'd be hiking down (and down and down) to
+
 ::: {layout-ncol="3"}
 
-![met up with some buddies, looking down on the reservoir we were about to walk down (and down and down) to](../images/day-19/IMG_1938.jpeg)
+![ran into some buddies at the top](../images/day-19/IMG_1938.jpeg)
 
 ![but we made it!!](../images/day-19/IMG_1956.jpeg)
 
-![and had a titanic moment](../images/day-19/IMG_1959.jpeg)
+![and had a titanic moment with andreas (sweden) and sarah (hawaii)](../images/day-19/IMG_1959.jpeg)
 
 :::
+
+it was super hot out that day and it was a bit maddening that we couldn't get in the lake
 
 ::: {layout-ncol="3"}
 
@@ -58,11 +63,11 @@ categories:
 
 :::
 
-\ then surprise surprise, we had to walk back up the other side!\
+then surprise surprise, we had to walk back up the other side!
 
 ::: {layout-ncol="3"}
 
-![but luckily there was a cute restaurant halfway up ](../images/day-19/IMG_1973.jpeg)
+![but luckily there was a cute restaurant halfway up where we ran into two other friends, jon and andreas ](../images/day-19/IMG_1973.jpeg)
 
 ![with rejuvinating icecream](../images/day-19/IMG_1974.jpeg)
 
@@ -70,29 +75,39 @@ categories:
 
 :::
 
-\ made it to my albergue and took a jaunt around the tiny town (bc for whatever reason after i walk all day i arrive and want to go for another walk) \
+my walking buddies stopped in grandas de salime but i'd booked a bed 5km ahead in castro. that last bit was pretty tough -- hot and sweaty and my blisters were really getting to me
 
-::: {layout-ncol="3"}
+::: {layout-ncol="2"}
+
+![hot open countryside on the way to castro](../images/day-19/IMG_1980.jpeg)
+
+![my albergue!](../images/day-19/IMG_1991.jpeg)
+
+:::
+
+but i finally made it to my albergue and took a jaunt around the tiny town -- it sounds silly but after walking all day i usually took a shower and then went for a walk around my new spot
+
+::: {layout-ncol="2"}
 
 ![they had these cool rock fences](../images/day-19/IMG_1989.jpeg)
 
 ![and an old chapel right next to the albergue](../images/day-19/IMG_1990.jpeg)
 
-![there she is!](../images/day-19/IMG_1991.jpeg)
-
 :::
 
-\ the albergue was pretty empty so i actually got a room to myself, it was incredible
+the albergue was pretty empty that night so i actually got a room to myself, it was incredible
 
 ::: {layout-ncol="3"}
 
 ![it was a classic old building with beautiful pastoral views](../images/day-19/IMG_1987.jpeg)
 
-![i tried an asturian classic, fabada. but they gave me enough to feed an army](../images/day-19/IMG_1993.jpeg)
+![i ordered fabada, an asturian classic, but they gave me enough to feed an army](../images/day-19/IMG_1993.jpeg)
 
-![and opposite proportions of the host's homemade wine hehe](../images/day-19/IMG_1995.jpeg)
+![and opposite proportions of the host's homemade elderberry apertif hehe](../images/day-19/IMG_1995.jpeg)
 
 :::
+
+![hanging out after dinner](../images/day-19/daa64141-a0dd-4639-985d-a9c155969f3c.jpg)
 
 
 [← Previous Day](2026-07-20-colinas-de-arriba-berducedo.qmd) | [Next Day →](2026-07-22-castro-a-fonsagrada.qmd)

@@ -15,6 +15,7 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 25 km (16 miles)
 
+i woke up a whole new person -- it's amazing what a bed with real sheets can do to a person
 
 ::: {layout-ncol="2"}
 
@@ -24,10 +25,11 @@ categories:
 
 :::
 
+i went in search of a cafe for breakfast but had forgotten it was sunday and everything was closed -- so more fuet it is! 
 
 ::: {layout-ncol="3"}
 
-![the day had a renewed brightness](../images/day-17/IMG_1611.jpeg)
+![the trail felt a lot more welcoming than yesterday](../images/day-17/IMG_1611.jpeg)
 
 ![now that's the look of a girl renewed](../images/day-17/IMG_1642.jpg)
 
@@ -37,7 +39,7 @@ categories:
 
 ::: {layout-ncol="4"}
 
-![these cows were ringadingin their bells and it was so peaceful](../images/day-17/IMG_1653.jpeg)
+![these cows were ring-a-dingin their bells and it was so peaceful](../images/day-17/IMG_1653.jpeg)
 
 ![lots of pretty farmland](../images/day-17/IMG_1657.jpeg)
 
@@ -56,14 +58,18 @@ categories:
 
 :::
 
+of course i had to take the 1 mile detour to see an abandoned church (i'd only seen hundreds so far)
+
 ::: {layout-ncol="2"}
 
-![ofc i had to take the 1 mile detour to see an abandoned church (only seen hundreds so far)](../images/day-17/IMG_1663.jpeg)
+![abandoned but still gorgeous](../images/day-17/IMG_1663.jpeg)
 
-![but so cool!!](../images/day-17/IMG_1666.jpeg)
+![so cool & a little spooky in there](../images/day-17/IMG_1666.jpeg)
 
 
 :::
+
+i stopped at a restaurant/shop in campiello that was bustling with pilgrims, which was shocking since i hadn't seen anyone on the path all morning. but i ran into rosbry and lara there, bought a half kilo of cherries, some nuts, and other snacks for the road, and we had a great time walking the rest of the way to the albergue together
 
 ::: {layout-ncol="2"}
 
@@ -81,9 +87,13 @@ categories:
 
 ![](../images/day-17/IMG_1679.jpeg)
 
-![mrs yogi](../images/day-17/IMG_1682.jpeg)
+![rosbry stopped to do some crazy yoga poses with yoda](../images/day-17/IMG_1682.jpeg)
 
 :::
+
+we eventually got to colinas de arriba, a tiny town (population of 12 people) that is right before los hospitales -- the most talked about segment of the primitivo. it's a remote, high-altitude section that gets its name from the ruins of medieval pilgrim shelters that are scattered along the path -- and it runs 25km without any water sources or shops so you have to come prepared.
+
+the albergue was really nice, and our pilgrim numbers definitely doubled or tripled the population of the town itself.
 
 ::: {layout-ncol="2"}
 
@@ -93,7 +103,8 @@ categories:
 
 :::
 
-\ somehow i didnt get any pictures of it but this was the night of the world cup and spain won! we were in a town of 6 people but found a tv and everyone in the albergue gathered to watch (sorry argentines in the room) \
+somehow i didnt get any pictures of it, but this was the night of the world cup finals and spain won! there was a tv in the dining room and everyone in the albergue gathered to watch (sorry argentines in the room)
 
+this was probably one of the most remote places in spain to be watching the game -- which was just fine by me since id heard from people staying in larger cities who couldn't get a minute of sleep with all the world cup excitement. but it was still super cool to be in spain for the big win!
 
 [← Previous Day](2026-07-18-la-espina-tineo.qmd) | [Next Day →](2026-07-20-colinas-de-arriba-berducedo.qmd)

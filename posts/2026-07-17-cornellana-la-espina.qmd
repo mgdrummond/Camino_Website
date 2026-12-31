@@ -16,6 +16,7 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 22 km (14 miles)
 
+a fog came in today and so for the first time i wasn't totally drenched in sweat on the hike -- i could get used to that.
 
 ::: {layout-ncol="2"}
 
@@ -35,9 +36,11 @@ categories:
 
 :::
 
+just before Salas, i met a girl who was setting up a roadside cafe for pilgrims -- she said rent in asturias is cheap enought that she can sell drinks to pilgrims in the summer and make enough to just hangout with her chickens all winter and do art. maybe i should move to asturias
+
 ::: {layout-ncol="3"}
 
-![a girl who was living my dream was setting up this van for pilgrims -- she said rent in asturias is super cheap so she can sell drinks to pilgrims in the summer and make enough to just hangout with her cats and chickens all winter and do art ](../images/day-15/IMG_1513.jpeg)
+![she made me a matcha and some delicious banana bread](../images/day-15/IMG_1513.jpeg)
 
 ![i was always amazed to see people using their own houses for camino directions](../images/day-15/IMG_1517.jpeg)
 
@@ -54,6 +57,8 @@ categories:
 ![yummy](../images/day-15/IMG_1509.jpeg)
 
 :::
+
+i walked the whole day alone, which was pretty peaceful after kind of a loud night.
 
 ::: {layout-ncol=3}
 
@@ -80,6 +85,8 @@ categories:
 ![love when they tell you how far to go](../images/day-15/IMG_1545.jpeg)
 
 :::
+
+i got to my albergue really early, so i just got to hangout, play guitar, and chat with the host and a volunteer working there, who were both from holland. kind of a funky place but super nice people. i think their albergue was pretty new and wasn't really on the map yet so it was just me, a father and daughter from taiwan, and a guy from belarus.
 
 [← Previous Day](2026-07-16-paladin-cornellana.qmd) | [Next Day →](2026-07-18-la-espina-tineo.qmd)
 

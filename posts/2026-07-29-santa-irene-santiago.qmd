@@ -15,7 +15,7 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 25 km (16 miles)
 
-\ we got an early start, on the road before 6:30. and took very few photos, just trying to soak in the peacefulness of the quiet morning before our big arrival. 
+we got an early start on our last day, on the road before 6:30, in an effort to enjoy the peace of the pre-dawn path, and to arrive to santiago at a reasonable time. i took very few photos, just trying to soak in the peacefulness of the quiet morning before our big arrival. 
 
 ::: {layout-ncol="3"}
 
@@ -27,17 +27,19 @@ categories:
 
 :::
 
-\ when we got about 5 miles away i started to get crazy butterflies in my stomach, not sure how i would handle the end of this journey.
+when we got about 5 miles away i started to get crazy butterflies in my stomach, not sure how i would handle the end of this journey.
+
+everyone i was with had been there before so i was the only one with no idea where we were or how close we were to the cathedral
 
 ::: {layout-ncol="2"}
 
 ![entering santiago](../images/day-27/IMG_2350.jpeg)
 
-![about to enter the cathedral square with a barefoot Vivi. everyone i was with had been there before so i was the only one with no idea where we were or how close we were to the cathedral ](../images/day-27/215bed04-c6aa-4cdc-89c4-6b5c4c088009.jpg)
+![about to enter the cathedral square with a barefoot Vivi ](../images/day-27/215bed04-c6aa-4cdc-89c4-6b5c4c088009.jpg)
 
 :::
 
-\ then suddenly there we were!
+then suddenly there we were!
 
 ::: {layout-ncol="2"}
 
@@ -48,7 +50,7 @@ categories:
 :::
 
 
-![we took some pictures and then just collapsed and stayed sweltering in the sun for ages in front of the cathedral, watching other pilgrims come in and celebrate](../images/day-27/IMG_0565.jpg)
+![we took some pictures and then just collapsed in the middle of the plaza, and stayed sweltering in the sun for ages in front of the cathedral, watching other pilgrims come in and celebrate](../images/day-27/IMG_0565.jpg)
 
 
 ::: {layout-ncol="3"}
@@ -73,19 +75,19 @@ categories:
 
 :::
 
-\ and we went to the evening mass \
+and we went to the evening mass at the catedral de santiago
 
 ::: {layout-ncol="3"}
 
 ![](../images/day-27/9DB1583F-FFCA-4509-AD6A-866C308B0820.jpg)
 
-![](../images/day-27/IMG_2380.jpeg)
+![the famous botafumeiro](../images/day-27/IMG_2380.jpeg)
 
 ![](../images/day-27/IMG_2382.jpeg)
 
 :::
 
-\ and took more pictures
+and took more pictures
 
 ::: {layout-ncol="3"}
 
@@ -93,22 +95,22 @@ categories:
 
 ![](../images/day-27/AA5AEF9B-1CD6-4314-8CD4-8BFEDE784C81.jpg)
 
-![](../images/day-27/AE1A1EBD-936A-4F26-A725-C949148815B6.jpg)
+![i think i've finally mastered the jump shot-- in flip flops no less](../images/day-27/AE1A1EBD-936A-4F26-A725-C949148815B6.jpg)
 
 :::
 
-\ then another round of dinner and drinks with my pilgrim family \
+then another round of dinner and drinks with my pilgrim family
 
 ::: {layout-ncol="3"}
 
-![](../images/day-27/IMG_2397.jpeg)
+![](../images/day-27/IMG_2388.jpeg)
 
 ![](../images/day-27/b3e9eca0-14a7-4021-8b66-44e156d38665.jpg)
 
-![and ended with the full moon rising over the cathedral](../images/day-27/IMG_2388.jpeg)
+![and ended with the full moon rising over the cathedral](../images/day-27/IMG_2397.jpeg)
 
 :::
 
-\ ta-da!
+ta-da!
 
 [← Previous Day](2026-07-28-ribadiso-santa-irene.qmd)

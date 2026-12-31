@@ -2,14 +2,10 @@
 title: "Day 16: La Espina to Tineo"
 date: 2026-07-18
 image: "../images/day-16/IMG_1578.jpeg"
-description: "the day shit hit the fan"
+description: "woke up feeling horribly ill and kept walking anyway"
 categories:
   - Camino Primitivo
 ---
-
-## A very bad day
-
-\ got horribly ill and kept walking anyway
 
 
 ## The route
@@ -20,19 +16,19 @@ categories:
 - **Route:** Camino Primitivo
 - **Distance:** 14 km (9 miles)
 
-\ today i woke up feeling horrible. i got ready to go on time and then realized i wasn't gonna make it. the albergue host was super nice and let me stay and go back to bed for a few hours thank god.
+i woke up feeling terrible but got myself up and ready to go on time and then realized i wasn't gonna make it very far if i got out on the road. the albergue host was super nice and let me stay and go back to bed for a few hours, thank god. i was looking green enough that he even offered to drive me to the next town but i figured i could get there -- only 14km away.
 
 ::: {layout-ncol="3"}
 
 ![realizing something was terribly wrong](../images/day-16/IMG_1557.jpeg)
 
-![choking down the most nothing breakfast i could find](../images/day-16/IMG_1559.jpeg)
+![ate the most nothing breakfast i could find](../images/day-16/IMG_1559.jpeg)
 
 ![hanging out in the common room trying to decide if i needed to go to a hospital](../images/day-16/IMG_1561.jpeg)
 
 :::
 
-
+mercifully it was another cool foggy day, walking through really beautiful rolling hills of farmland. 
 
 ::: {layout-ncol="2"}
 
@@ -46,18 +42,19 @@ categories:
 
 ![took a picture of a taxi number in case things got worse on the road](../images/day-16/IMG_1563.jpeg)
 
-![realizing trying to walk to tineo was a terrible idea](../images/day-16/IMG_1573.jpeg)
+![the tight hip belt on my backpack was rough on the ol stomach](../images/day-16/IMG_1573.jpeg)
 
 ![majestic horses mocking my sickness](../images/day-16/IMG_1565.jpeg)
 
 :::
 
+at a small church i ran into rosbry and lara, two italian women i'd met the night before, and we walked together for a while which helped keep me sane
 
 ::: {layout-ncol="2"}
 
 ![another horreo](../images/day-16/IMG_1578.jpeg)
 
-![thank freaking heck, i made it to the outskirts of tineo](../images/day-16/IMG_1584.jpeg)
+![thank freaking heck, we made it to the outskirts of tineo](../images/day-16/IMG_1584.jpeg)
 
 :::
 
@@ -65,11 +62,10 @@ categories:
 
 ![had a lot of stops today, including at any little prayer boxes (PLEASE HELP ME LITTLE GUY)](../images/day-16/IMG_1581.jpeg)
 
-![ ](../images/day-16/IMG_1582.jpeg)
+![a pilgrim pointing the way](../images/day-16/IMG_1582.jpeg)
 
 :::
 
-\ in my crazed state i knew it'd be absolutely awful to spend the night in an albergue so i booked my only hotel of the trip. and well what do you know but the only one with availability so last minute is a fancy hotel. here i come!
 
 ::: {layout-ncol="2"}
 
@@ -79,16 +75,17 @@ categories:
 
 :::
 
-\ we're talking private bathroom, white fluffy towels, big ol bathtub, the whole shabang. anything would've been an upgrade from where I'd been staying but this felt like luxury
+in my crazed state i knew it'd be absolutely awful to spend the night in an albergue, so i booked my only hotel of the trip. and what do you know but the only one with such last minute availability was a really fancy hotel. don't mind if i do! we're talking private bathroom, white fluffy towels, big ol bathtub, the whole shabang. anything would've been an upgrade from where I'd been staying but this felt like luxury
 
 ::: {layout-ncol="2"}
 
 ![a three hour boiling hot bath later... i was human again and off in search of food ](../images/day-16/IMG_1592.jpeg)
 
-![immediately ran into mr liam (seen aerating the local cider) who introduced me to his friends that i'd remeet several days later and spend the rest of my trip with](../images/day-16/Screenshot2026-12-13at10.14.59PM.jpeg)
+![immediately ran into liam (seen aerating the local cider) ](../images/day-16/Screenshot2026-12-13at10.14.59PM.jpeg)
 
 :::
 
+liam introduced me to some of his friends over a pilgrim dinner (many restaraunts offer "pilgrim meals" that are gigantic and pretty cheap). there were some french and englishmen in the group and they were getting riled up to watch the English v France world cup game. i was still kinda out of it but i'd meet them again several days later and would end up walking with them all the way to santiago!
 
 
 [← Previous Day](2026-07-17-cornellana-la-espina.qmd) | [Next Day →](2026-07-19-tineo-colinas-de-arriba.qmd)

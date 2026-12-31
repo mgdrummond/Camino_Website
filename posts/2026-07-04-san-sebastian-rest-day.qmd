@@ -9,7 +9,6 @@ categories:
 
 As I said, I woke up like the dead. Sore all over, exhausted, a bit demoralized. I got out of bed at the last minute to request another night stay because I knew I wouldn't make the next stage. Instead, I hiked all over San Sebastián -- some rest day!
 
-
 ## The route
 
 **___ → ___**
@@ -18,11 +17,13 @@ As I said, I woke up like the dead. Sore all over, exhausted, a bit demoralized.
 - **Route:** Camino del Norte
 - **Distance:** __ km (__ miles)
 
+First thing's first -- laundromat! Then a cafe and trip to one of the nicest beaches I've ever been to -- Playa de La Concha-- and some hiking of course!
+
 ::: {layout-ncol="3"}
 
-![first things first- laundry! of course the laundromat was at the top of a bigg hill. nice views though ](../images/day-02/IMG_0120.jpeg)
+![of course the laundromat was at the top of a big ass hill. nice views though ](../images/day-02/IMG_0120.jpeg)
 
-![then the beach! gorgeous gorgeous beach here](../images/day-02/IMG_0136.jpeg)
+![then the beach! gorgeous gorgeous beach here-- although scary to leave all your worldly belongings on the beach to go out for a swim](../images/day-02/IMG_0136.jpeg)
 
 ![then a hike above the city on mount urgall](../images/day-02/IMG_0155.jpeg)
 
@@ -30,7 +31,7 @@ As I said, I woke up like the dead. Sore all over, exhausted, a bit demoralized.
 
 ::: {layout-ncol="4"}
 
-![At the fort atop Mount Urgall](../images/day-02/IMG_0293.jpg)
+![At the fort atop Mt Urgall](../images/day-02/IMG_0293.jpg)
 
 ![I keep running into aperal spritzes... this one at a little bar on Mount Urgall](../images/day-02/IMG_0416.jpeg)
 
@@ -49,7 +50,6 @@ As I said, I woke up like the dead. Sore all over, exhausted, a bit demoralized.
 
 :::
 
-some nice old italian biker man did tell me happy fourth of july, although a day late.
 
 
 [← Previous Day](2026-07-03-irun-san-sebastian.qmd) | [Next Day →](2026-07-05-san-sebastian-zarautz.qmd)

@@ -16,7 +16,7 @@ categories:
 - **Distance:** 20 km (13 miles)
 
 
-\ I was the first to hit the road this morning, after the best breakfast I'd had yet.
+I was the first to hit the road this morning, off before anyone else had come down for breakfast (the best i'd had yet!)
 
 ::: {layout-ncol="2"}
 
@@ -26,7 +26,7 @@ categories:
 
 :::
 
-
+I met a couple from Sydney, Miranda & Markus, and we walked together for a lot of the day
 
 ::: {layout-ncol="3"}
 
@@ -34,11 +34,11 @@ categories:
 
 ![grazez](../images/day-14/IMG_1449.jpeg)
 
-![traditional corn storage buildings are all over the place in various stages of degredation](../images/day-14/IMG_1455.jpeg)
+![traditional corn storage buildings called horreos are all over the place in various stages of degredation](../images/day-14/IMG_1455.jpeg)
 
 :::
 
-\ learned how kiwis grow (weirdly)
+learned how kiwis grow (weirdly)
 
 ::: {layout-ncol="2"}
 
@@ -52,34 +52,47 @@ categories:
 
 ![sleepy fella](../images/day-14/IMG_1457.jpeg)
 
-
 ![pretty bridges ](../images/day-14/IMG_1472.jpeg)
 
 ![oh hello](../images/day-14/IMG_1465.jpeg)
 
 :::
 
-::: {layout-ncol="4"}
+my two albergue options for the day were 20km or 35km, and as soon as i got to the closer one it was an easy decision. it was based inside an old monastery that had just turned 1,001 years old! but i got there before it opened so i got some time to hang around outside.
+
+::: {layout-ncol="3"}
 
 ![arrived early to the monastery so i camped out](../images/day-14/IMG_1474.jpeg)
 
-
 ![i got comfy and started my journalling for the day](../images/day-14/IMG_1478.jpeg)
 
-![](../images/day-14/IMG_1487.jpeg)
+![the gate to the albergue section](../images/day-14/IMG_1487.jpeg)
 
-![the albergue keeper was an old old man who couldn't really talk or hear and yet he got all the pilgrims in all their languages situated and settled. he had lots of cats. ](../images/day-14/IMG_1479.jpeg)
 
 :::
+
+the albergue keeper was an old old man who it seemed couldn't really talk or hear and yet he got all the pilgrims in all their various languages situated and settled. pretty impressive
 
 ::: {layout-ncol="2"}
 
-
 ![some friends from last night arrived a bit after me and went right to sleep ](../images/day-14/IMG_1477.jpeg)
 
-![it was raining all evening, which was super magical sitting under the walkway of a 1,001 year old monastery, listing to the rain and doing yoga with this sweet silly italian lady ](../images/day-14/IMG_1480.jpeg)
+![the courtyard where we hung out for the evening ](../images/day-14/IMG_1480.jpeg)
 
 :::
+
+there were no meals at this albergue so i walked to town and bought a ginormous empanada, which i'd eat for like three days
+
+it was raining all evening, which seemed pretty magical sitting under the walkway of an ancient monastery, listing to the rain, and doing yoga with this sweet silly italian lady named Rosbry, who i'd see off and on to the end of the camino. she taught the lesson in broken english which was super impressive since it's her third language 
+
+::: {layout-ncol="2"}
+
+![the host had lots of cats trying to get out of the rain. ](../images/day-14/IMG_1479.jpeg)
+
+![Rosbry had me take a video of our yoga session so she could post it hehe ](../images/day-14/Screenshot2026-12-26at7.17.59PM.png)
+
+:::
+
 
 [← Previous Day](2026-07-15-villaviciosa-paladin.qmd) | [Next Day →](2026-07-17-cornellana-la-espina.qmd)
 

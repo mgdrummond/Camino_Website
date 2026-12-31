@@ -7,13 +7,11 @@ categories:
   - Camino del Norte
 ---
 
-## So it begins
+## Off we go!
 
-I woke up in my teeny old hotel room, packed up my 50L Deuter and set off for the first time of many! And of course it was raining.
+I woke up in my teeny old hotel room, packed up my 50L Deuter and set off for the first time of many! And of course it was raining despite the 0% chance of rain on the weather app.
 
-Being the overachiever that I am, I decided to walk a mile backwards and cross into France so that I could start from THE VERY BEGINNING. When the day turned out to be 25 miles I would really regret this choice. But it was still pretty cool. And I can say I went to France!
-
-
+Being the overachiever that I am, I decided to walk a mile backwards and cross into France so that I could start from THE VERY BEGINNING. When the day turned out to be 26 miles I would come to regret this choice. But it was still pretty cool. And I can say I went to France!
 
 ## The route
 
@@ -34,6 +32,13 @@ Being the overachiever that I am, I decided to walk a mile backwards and cross i
 
 :::
 
+
+So, one of the neat things about the Camino is that you don't (technically) need any maps. There are yellow arrows painted on sidewalks, trees, houses, fences — pretty much anywhere you can think of. Sometimes, instead of an arrow, you'll find a scallop shell, one of the primary symbols of the Camino. The grooves of the shell represent the many different Camino routes (there are 7 commonly recognized routes, each with a different starting point), all converging in Santiago de Compostela. 
+
+But to me, these markings were very easy to miss, especially in the first week or so as I got used to looking out for them. So it was pretty to get off track and you'd have to backtrack till you found an arrow to follow.
+
+It was so cool to walk back through the town I'd explored the day before, but this time following the arrows and scallops of the camino. It took me by many places I'd been already -- last night's restaurant, and my bus stop -- but suddenly I was out of town, headed down an overgrown trail alongside some farmland. Bye to all I know!
+
 ::: {layout-ncol="2"}
 
 ![i walked through familiar streets of irun, then out of town and onto farm paths ](../images/day-01/IMG_9964.jpeg)
@@ -41,6 +46,8 @@ Being the overachiever that I am, I decided to walk a mile backwards and cross i
 ![my first big hill, looking down on the coast close to irun ](../images/day-01/IMG_9972.jpeg)
 
 :::
+
+The first day of the Norte is probably the most challenging, as you have to pass over Mount Jaizkibel and other surrounding ridges. So there's lots of long ups and long downs and repeat. But beautiful cliffside views to go with it! Except it was pouring rain for the first half of the day so I missed out on a lot of that.
 
 ::: {layout-ncol="3"}
 
@@ -54,11 +61,9 @@ Being the overachiever that I am, I decided to walk a mile backwards and cross i
 
 ::: {layout-ncol="2"}
 
-
-![Took a 1 minute ferry ride that cost 2 euro](../images/day-01/IMG_0014.jpeg)
+![Took a 1 minute ferry ride across Pasaia harbor that cost 1.95 euro](../images/day-01/IMG_0014.jpeg)
 
 ![just a quick hop](../images/day-01/IMG_0010.jpeg)
-
 
 :::
 
@@ -70,21 +75,21 @@ Being the overachiever that I am, I decided to walk a mile backwards and cross i
 
 ![Many many many stairs back up into the mountains after coming down down down (this is a recurring theme in basque country)](../images/day-01/IMG_0033.jpeg)
 
-
 :::
 
 ::: {layout-ncol="3"}
 
-
 ![stairs stairs stairs](../images/day-01/IMG_0022.jpeg)
 
-![wild hydrangeas!](../images/day-01/IMG_0053.jpeg)
+![the wild hydrangeas blew my mind!](../images/day-01/IMG_0053.jpeg)
 
 ![the old way](../images/day-01/IMG_0054.jpeg)
 
 :::
 
+I played hiker leap frog with a day-hiking family from England, who were super nice but gave me some bad advice. They told me there was a slightly longer and harder path up ahead that was SO worth it (it was not, I totally should not have added more miles to my day).
 
+In my last 3 miles I took a rest at a cliffside overlook in the middle of nowhere and listened to a spanish couple quietly reading aloud from Alice in Wonderland which was really sweet and strange. I felt a lot like Alice today, wandering alone in a brand new world.
 
 ::: {layout-ncol="2"}
 
@@ -106,11 +111,10 @@ I almost literally crawled into San Sebastian. The day was much much harder and 
 
 :::
 
-## Looking back
 
-When you’re absolutely dead at mile 15, do NOT listen to mans who says hey this longer path is a bit further and harder but so worth it. it is not worth it. you are already died. do not take the long way.
+I could barely crawl into my hostel bunk bed, but I slept like the dead -- despite the lack of AC, the 8 man bunk room, and the crazy party going on outside. 
 
-I could barely crawl into my hostel bunk bed, but I slept like the dead and also woke up like the dead. This was the only time in my trip that I briefly considered quitting. The day was much longer and harder than I anticipated, it poured rain much of the day, my hips were raw from the backpack, and I'd had a bad run in with a creep (he's in jail now). But it all gets better from here!
+This was the only time in my trip that I briefly considered quitting. The day was much longer and harder than I anticipated, it poured rain much of the day, my hips were raw from the backpack, and I'd had a bad run in with a creep (he got arrested). But it all gets better from here!
 
 [← Previous Day](2026-07-02-arrival.qmd) | [Next Day →](2026-07-04-san-sebastian-rest-day.qmd)
 
